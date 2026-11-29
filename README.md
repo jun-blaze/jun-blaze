@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.11.29 | [[꾸브라꼬 리팩토링 8편] 안전하지 않은 해시](https://velog.io/@whdkqls122/%EA%BE%B8%EB%B8%8C%EB%9D%BC%EA%BC%AC-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-8%ED%8E%B8-%EC%95%88%EC%A0%84%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-%ED%95%B4%EC%8B%9C) | [@whdkqls122](https://velog.io/@whdkqls122) |
-| 2026.11.29 | [[UMC 블로그 챌린지] PE 파트 9주차](https://velog.io/@coth4498/UMC-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B1%8C%EB%A6%B0%EC%A7%80-PE-%ED%8C%8C%ED%8A%B8-9%EC%A3%BC%EC%B0%A8) | [@coth4498](https://velog.io/@coth4498) |
-| 2026.11.29 | [[스나이퍼팩토리] AIaaS 마스터클래스 13주차 후기](https://velog.io/@blue00400/%EC%8A%A4%EB%82%98%EC%9D%B4%ED%8D%BC%ED%8C%A9%ED%86%A0%EB%A6%AC-AIaaS-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-13%EC%A3%BC%EC%B0%A8-%ED%9B%84%EA%B8%B0) | [@blue00400](https://velog.io/@blue00400) |
-| 2026.11.29 | [[SK행복나눔재단] 2027 Sunny Scholar 6기 모집](https://velog.io/@korea2/SK%ED%96%89%EB%B3%B5%EB%82%98%EB%88%94%EC%9E%AC%EB%8B%A8-2027-Sunny-Scholar-6%EA%B8%B0-%EB%AA%A8%EC%A7%91) | [@korea2](https://velog.io/@korea2) |
-| 2026.11.29 | [[혼공머신] 2-1. 훈련 세트와 테스트 세트](https://velog.io/@dlrudgus05/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0-2-1.-%ED%9B%88%EB%A0%A8-%EC%84%B8%ED%8A%B8%EC%99%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8) | [@dlrudgus05](https://velog.io/@dlrudgus05) |
-| 2026.11.29 | [[혼공머신] 0. 머신러닝 공부를 시작하며](https://velog.io/@dlrudgus05/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0-0.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B3%B5%EB%B6%80%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EB%A9%B0) | [@dlrudgus05](https://velog.io/@dlrudgus05) |
+| 2026.11.30 | [[CMake 05] - 인터페이스 라이브러리와 경고 설정](https://velog.io/@gyulari/CMake-05-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%99%80-%EA%B2%BD%EA%B3%A0-%EC%84%A4%EC%A0%95) | [@gyulari](https://velog.io/@gyulari) |
+| 2026.11.30 | [Time Slicing](https://velog.io/@dobee1020/Time-Slicing) | [@dobee1020](https://velog.io/@dobee1020) |
+| 2026.11.30 | [Interrupt와 Linux Kernel의 지연 처리](https://velog.io/@jeunjeong/Interrupt%EC%99%80-Linux-Kernel%EC%9D%98-%EC%A7%80%EC%97%B0-%EC%B2%98%EB%A6%AC) | [@jeunjeong](https://velog.io/@jeunjeong) |
+| 2026.11.30 | [문제가 생겼을 때, 내가 바꿀 수 있는 조건은 무엇인가](https://velog.io/@bbqgo807/%EB%AC%B8%EC%A0%9C%EA%B0%80-%EC%83%9D%EA%B2%BC%EC%9D%84-%EB%95%8C-%EB%82%B4%EA%B0%80-%EB%B0%94%EA%BF%80-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%A1%B0%EA%B1%B4%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-90f61e) | [@bbqgo807](https://velog.io/@bbqgo807) |
+| 2026.11.30 | [[마켓랩 모의투자 일지] 2026-11-29 수집 보완과 거래 결과를 구분한 휴장일](https://velog.io/@kkd9013/marketlab-paper-2026-11-29) | [@kkd9013](https://velog.io/@kkd9013) |
+| 2026.11.30 | [인용 79건에 출처 칸을 붙였더니 9건이 비었습니다 — 법령은 튜플로, 약관은 다른 타입으로](https://velog.io/@returncare/%EC%9D%B8%EC%9A%A9-79%EA%B1%B4%EC%97%90-%EC%B6%9C%EC%B2%98-%EC%B9%B8%EC%9D%84-%EB%B6%99%EC%98%80%EB%8D%94%EB%8B%88-9%EA%B1%B4%EC%9D%B4-%EB%B9%84%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4-%EB%B2%95%EB%A0%B9%EC%9D%80-%ED%8A%9C%ED%94%8C%EB%A1%9C-%EC%95%BD%EA%B4%80%EC%9D%80-%EB%8B%A4%EB%A5%B8-%ED%83%80%EC%9E%85%EC%9C%BC%EB%A1%9C) | [@returncare](https://velog.io/@returncare) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
