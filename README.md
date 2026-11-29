@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.11.29 | [[백엔드] Java에서 같은 예약 시각이 왜 두 개의 Instant가 될까?](https://velog.io/@mynolee/java-localdatetime-instant-dst-booking) | [@mynolee](https://velog.io/@mynolee) |
-| 2026.11.29 | [[군집 합의 Day 0] 60일 동안 군집 합의 제어 배우기](https://velog.io/@jun_ossystem/%EA%B5%B0%EC%A7%91-%ED%95%A9%EC%9D%98-Day-0-60%EC%9D%BC-%EB%8F%99%EC%95%88-%EA%B5%B0%EC%A7%91-%ED%95%A9%EC%9D%98-%EC%A0%9C%EC%96%B4-%EB%B0%B0%EC%9A%B0%EA%B8%B0-8tjmlh9v) | [@jun_ossystem](https://velog.io/@jun_ossystem) |
-| 2026.11.29 | [[GEO] 마무리: GEO 점검 체크리스트와 다음 공부](https://velog.io/@jun2k5/geo-15-wrap-up) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [[GEO] 서버 로그로 AI 크롤러 방문 확인하기: User-Agent와 공식 IP 목록](https://velog.io/@jun2k5/geo-14-server-logs) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [[GEO] 측정 도구 만들기: 응답에서 인용과 언급 세기](https://velog.io/@jun2k5/geo-13-measure-tool) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [[GEO] 측정 설계: 질의셋, 지표, 반복 실행](https://velog.io/@jun2k5/geo-12-measurement-design) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.11.29 | [[꾸브라꼬 리팩토링 8편] 안전하지 않은 해시](https://velog.io/@whdkqls122/%EA%BE%B8%EB%B8%8C%EB%9D%BC%EA%BC%AC-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-8%ED%8E%B8-%EC%95%88%EC%A0%84%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-%ED%95%B4%EC%8B%9C) | [@whdkqls122](https://velog.io/@whdkqls122) |
+| 2026.11.29 | [[UMC 블로그 챌린지] PE 파트 9주차](https://velog.io/@coth4498/UMC-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B1%8C%EB%A6%B0%EC%A7%80-PE-%ED%8C%8C%ED%8A%B8-9%EC%A3%BC%EC%B0%A8) | [@coth4498](https://velog.io/@coth4498) |
+| 2026.11.29 | [[스나이퍼팩토리] AIaaS 마스터클래스 13주차 후기](https://velog.io/@blue00400/%EC%8A%A4%EB%82%98%EC%9D%B4%ED%8D%BC%ED%8C%A9%ED%86%A0%EB%A6%AC-AIaaS-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-13%EC%A3%BC%EC%B0%A8-%ED%9B%84%EA%B8%B0) | [@blue00400](https://velog.io/@blue00400) |
+| 2026.11.29 | [[SK행복나눔재단] 2027 Sunny Scholar 6기 모집](https://velog.io/@korea2/SK%ED%96%89%EB%B3%B5%EB%82%98%EB%88%94%EC%9E%AC%EB%8B%A8-2027-Sunny-Scholar-6%EA%B8%B0-%EB%AA%A8%EC%A7%91) | [@korea2](https://velog.io/@korea2) |
+| 2026.11.29 | [[혼공머신] 2-1. 훈련 세트와 테스트 세트](https://velog.io/@dlrudgus05/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0-2-1.-%ED%9B%88%EB%A0%A8-%EC%84%B8%ED%8A%B8%EC%99%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%84%B8%ED%8A%B8) | [@dlrudgus05](https://velog.io/@dlrudgus05) |
+| 2026.11.29 | [[혼공머신] 0. 머신러닝 공부를 시작하며](https://velog.io/@dlrudgus05/%ED%98%BC%EA%B3%B5%EB%A8%B8%EC%8B%A0-0.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B3%B5%EB%B6%80%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%98%EB%A9%B0) | [@dlrudgus05](https://velog.io/@dlrudgus05) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
