@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.11.29 | [[SF 개발] 테스트 2: Callout Mock과 Stub API](https://velog.io/@jun2k5/sfdev-13-mock-stub) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [[SF 개발] 테스트 1: 테스트 클래스와 테스트 데이터 팩토리](https://velog.io/@jun2k5/sfdev-12-test-factory) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [[SF 개발] Apex 심화 11: Platform Event](https://velog.io/@jun2k5/sfdev-11-platform-event) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [오라클 성능 고도화 원리와 해법 1 - I/O 효율화 원리(Day18)](https://velog.io/@qkdnf325/%EC%98%A4%EB%9D%BC%ED%81%B4-%EC%84%B1%EB%8A%A5-%EA%B3%A0%EB%8F%84%ED%99%94-%EC%9B%90%EB%A6%AC%EC%99%80-%ED%95%B4%EB%B2%95-1-IO-%ED%9A%A8%EC%9C%A8%ED%99%94-%EC%9B%90%EB%A6%ACDay18) | [@qkdnf325](https://velog.io/@qkdnf325) |
-| 2026.11.29 | [[SF 개발] Apex 심화 10: 비동기 2, Batch와 Schedulable](https://velog.io/@jun2k5/sfdev-10-batch-schedulable) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.11.29 | [가상 면접 사례로 배우는 대규모 시스템 설계 기초 -(4)](https://velog.io/@alsgmlwkd33/%EA%B0%80%EC%83%81-%EB%A9%B4%EC%A0%91-%EC%82%AC%EB%A1%80%EB%A1%9C-%EB%B0%B0%EC%9A%B0%EB%8A%94-%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EA%B8%B0%EC%B4%88-4) | [@alsgmlwkd33](https://velog.io/@alsgmlwkd33) |
+| 2026.11.29 | [[백엔드] Java에서 같은 예약 시각이 왜 두 개의 Instant가 될까?](https://velog.io/@mynolee/java-localdatetime-instant-dst-booking) | [@mynolee](https://velog.io/@mynolee) |
+| 2026.11.29 | [[군집 합의 Day 0] 60일 동안 군집 합의 제어 배우기](https://velog.io/@jun_ossystem/%EA%B5%B0%EC%A7%91-%ED%95%A9%EC%9D%98-Day-0-60%EC%9D%BC-%EB%8F%99%EC%95%88-%EA%B5%B0%EC%A7%91-%ED%95%A9%EC%9D%98-%EC%A0%9C%EC%96%B4-%EB%B0%B0%EC%9A%B0%EA%B8%B0-8tjmlh9v) | [@jun_ossystem](https://velog.io/@jun_ossystem) |
+| 2026.11.29 | [[GEO] 마무리: GEO 점검 체크리스트와 다음 공부](https://velog.io/@jun2k5/geo-15-wrap-up) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.11.29 | [[GEO] 서버 로그로 AI 크롤러 방문 확인하기: User-Agent와 공식 IP 목록](https://velog.io/@jun2k5/geo-14-server-logs) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.11.29 | [[GEO] 측정 도구 만들기: 응답에서 인용과 언급 세기](https://velog.io/@jun2k5/geo-13-measure-tool) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.11.29 | [[GEO] 측정 설계: 질의셋, 지표, 반복 실행](https://velog.io/@jun2k5/geo-12-measurement-design) | [@jun2k5](https://velog.io/@jun2k5) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
