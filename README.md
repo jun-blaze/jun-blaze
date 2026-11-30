@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.11.30 | [완구 매장의 조립 체험 키트 제안, 스타트디비로 부품과 설명 자료를 연결하세요](https://velog.io/@codeline788/%EC%99%84%EA%B5%AC-%EB%A7%A4%EC%9E%A5%EC%9D%98-%EC%A1%B0%EB%A6%BD-%EC%B2%B4%ED%97%98-%ED%82%A4%ED%8A%B8-%EC%A0%9C%EC%95%88-%EC%8A%A4%ED%83%80%ED%8A%B8%EB%94%94%EB%B9%84%EB%A1%9C-%EB%B6%80%ED%92%88%EA%B3%BC-%EC%84%A4%EB%AA%85-%EC%9E%90%EB%A3%8C%EB%A5%BC-%EC%97%B0%EA%B2%B0%ED%95%98%EC%84%B8%EC%9A%94) | [@codeline788](https://velog.io/@codeline788) |
-| 2026.11.30 | [[M] 46. Permutations](https://velog.io/@yepi/M-46.-Permutations) | [@yepi](https://velog.io/@yepi) |
-| 2026.11.30 | [바이브코딩(Cursor·Bolt·Lovable)으로 만든 서비스, 월 2만 원대 표준 AWS 아키텍처로 배포하고 요금 폭탄 막는 법](https://velog.io/@doycho/vibecoding-aws-mvp-architecture-guide) | [@doycho](https://velog.io/@doycho) |
-| 2026.11.30 | [관측성(Observability) 3축과 OpenTelemetry — Prometheus pull 모델·PromQL 함정부터 Spring Boot Micrometer 계측, W3C traceparent 전파, SLI/SLO 알림 설계까지](https://velog.io/@ori_gui/%EA%B4%80%EC%B8%A1%EC%84%B1Observability-3%EC%B6%95%EA%B3%BC-OpenTelemetry-Prometheus-pull-%EB%AA%A8%EB%8D%B8PromQL-%ED%95%A8%EC%A0%95%EB%B6%80%ED%84%B0-Spring-Boot-Micrometer-%EA%B3%84%EC%B8%A1-W3C-traceparent-%EC%A0%84%ED%8C%8C-SLISLO-%EC%95%8C%EB%A6%BC-%EC%84%A4%EA%B3%84%EA%B9%8C%EC%A7%80) | [@ori_gui](https://velog.io/@ori_gui) |
-| 2026.11.30 | [[JAVA] 열거형(enum)과 제네릭(Generic)](https://velog.io/@seojung_/JAVA-%EC%97%B4%EA%B1%B0%ED%98%95enum%EA%B3%BC-%EC%A0%9C%EB%84%A4%EB%A6%ADGeneric) | [@seojung_](https://velog.io/@seojung_) |
-| 2026.11.30 | [[JAVA]ArrayList](https://velog.io/@seojung_/JAVAArrayList) | [@seojung_](https://velog.io/@seojung_) |
+| 2026.12.01 | [반도체 공정/설비 데이터 분석 공정 평가 및 최적화 (Feat. Excel) 2강 반도체 데이터의 종류](https://velog.io/@dudskadu1/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%84%A4%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EA%B3%B5%EC%A0%95-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94-Feat.-Excel-2%EA%B0%95-%EB%B0%98%EB%8F%84%EC%B2%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98-%EC%A2%85%EB%A5%98) | [@dudskadu1](https://velog.io/@dudskadu1) |
+| 2026.12.01 | [일본 유학 이야기](https://velog.io/@okeavos/%EC%9D%BC%EB%B3%B8-%EC%9C%A0%ED%95%99-%EC%9D%B4%EC%95%BC%EA%B8%B0) | [@okeavos](https://velog.io/@okeavos) |
+| 2026.12.01 | [10-1. 설계](https://velog.io/@alkh6397/10-1.-%EC%84%A4%EA%B3%84) | [@alkh6397](https://velog.io/@alkh6397) |
+| 2026.12.01 | [반도체 공정/설비 데이터 분석 공정 평가 및 최적화 (Feat. Excel) 1강 반도체 산업에서의 데이터](https://velog.io/@dudskadu1/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%84%A4%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EA%B3%B5%EC%A0%95-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94-Feat.-Excel-1%EA%B0%95-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85%EC%97%90%EC%84%9C%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0) | [@dudskadu1](https://velog.io/@dudskadu1) |
+| 2026.12.01 | [바텀시트를 열면 페이지가 옆으로 밀리는 이유](https://velog.io/@kimxeesoo/%EB%B0%94%ED%85%80%EC%8B%9C%ED%8A%B8%EB%A5%BC-%EC%97%B4%EB%A9%B4-%ED%8E%98%EC%9D%B4%EC%A7%80%EA%B0%80-%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%B0%80%EB%A6%AC%EB%8A%94-%EC%9D%B4%EC%9C%A0) | [@kimxeesoo](https://velog.io/@kimxeesoo) |
+| 2026.12.01 | [2026.11.27 1일 1로그](https://velog.io/@j8rl_chik/2026.11.27-1%EC%9D%BC-1%EB%A1%9C%EA%B7%B8) | [@j8rl_chik](https://velog.io/@j8rl_chik) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
