@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.01 | [반도체 공정/설비 데이터 분석 공정 평가 및 최적화 (Feat. Excel) 2강 반도체 데이터의 종류](https://velog.io/@dudskadu1/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%84%A4%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EA%B3%B5%EC%A0%95-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94-Feat.-Excel-2%EA%B0%95-%EB%B0%98%EB%8F%84%EC%B2%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98-%EC%A2%85%EB%A5%98) | [@dudskadu1](https://velog.io/@dudskadu1) |
-| 2026.12.01 | [일본 유학 이야기](https://velog.io/@okeavos/%EC%9D%BC%EB%B3%B8-%EC%9C%A0%ED%95%99-%EC%9D%B4%EC%95%BC%EA%B8%B0) | [@okeavos](https://velog.io/@okeavos) |
-| 2026.12.01 | [10-1. 설계](https://velog.io/@alkh6397/10-1.-%EC%84%A4%EA%B3%84) | [@alkh6397](https://velog.io/@alkh6397) |
-| 2026.12.01 | [반도체 공정/설비 데이터 분석 공정 평가 및 최적화 (Feat. Excel) 1강 반도체 산업에서의 데이터](https://velog.io/@dudskadu1/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%84%A4%EB%B9%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EA%B3%B5%EC%A0%95-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EC%B5%9C%EC%A0%81%ED%99%94-Feat.-Excel-1%EA%B0%95-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85%EC%97%90%EC%84%9C%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0) | [@dudskadu1](https://velog.io/@dudskadu1) |
-| 2026.12.01 | [바텀시트를 열면 페이지가 옆으로 밀리는 이유](https://velog.io/@kimxeesoo/%EB%B0%94%ED%85%80%EC%8B%9C%ED%8A%B8%EB%A5%BC-%EC%97%B4%EB%A9%B4-%ED%8E%98%EC%9D%B4%EC%A7%80%EA%B0%80-%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%B0%80%EB%A6%AC%EB%8A%94-%EC%9D%B4%EC%9C%A0) | [@kimxeesoo](https://velog.io/@kimxeesoo) |
-| 2026.12.01 | [2026.11.27 1일 1로그](https://velog.io/@j8rl_chik/2026.11.27-1%EC%9D%BC-1%EB%A1%9C%EA%B7%B8) | [@j8rl_chik](https://velog.io/@j8rl_chik) |
+| 2026.12.01 | [실전에서 유용한 표준 라이브러리](https://velog.io/@tasker_dev/%EC%8B%A4%EC%A0%84%EC%97%90%EC%84%9C-%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%91%9C%EC%A4%80-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC) | [@tasker_dev](https://velog.io/@tasker_dev) |
+| 2026.12.01 | [**글로벌 아이비 추출물 시장, 2034년까지 5,896만 달러 규모 도달 전망, 연평균 성장률(CAGR) 3.8% 기록**](https://velog.io/@arkhit24/%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%95%84%EC%9D%B4%EB%B9%84-%EC%B6%94%EC%B6%9C%EB%AC%BC-%EC%8B%9C%EC%9E%A5-2034%EB%85%84%EA%B9%8C%EC%A7%80-5896%EB%A7%8C-%EB%8B%AC%EB%9F%AC-%EA%B7%9C%EB%AA%A8-%EB%8F%84%EB%8B%AC-%EC%A0%84%EB%A7%9D-%EC%97%B0%ED%8F%89%EA%B7%A0-%EC%84%B1%EC%9E%A5%EB%A5%A0CAGR-3.8-%EA%B8%B0%EB%A1%9D) | [@arkhit24](https://velog.io/@arkhit24) |
+| 2026.12.01 | [클로드 코드 멀티에이전트 팀 가이드](https://velog.io/@mi_nini/%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%BD%94%EB%93%9C-%EB%A9%80%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%8C%80-%EA%B0%80%EC%9D%B4%EB%93%9C) | [@mi_nini](https://velog.io/@mi_nini) |
+| 2026.12.01 | [LLM 라우터란? 모든 AI 요청에 같은 모델을 쓸 필요는 없습니다](https://velog.io/@911f909000/LLM-%EB%9D%BC%EC%9A%B0%ED%84%B0%EB%9E%80-%EB%AA%A8%EB%93%A0-AI-%EC%9A%94%EC%B2%AD%EC%97%90-%EA%B0%99%EC%9D%80-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%93%B8-%ED%95%84%EC%9A%94%EB%8A%94-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4) | [@911f909000](https://velog.io/@911f909000) |
+| 2026.12.01 | [react \| 폼 다루기](https://velog.io/@cochocho/react-%ED%8F%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0) | [@cochocho](https://velog.io/@cochocho) |
+| 2026.12.01 | [20_판단 기준을 먼저 공개하고 처음 보는 질문으로 사이트에 붙일 AI를 정하기](https://velog.io/@neosiureu/20%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80%EC%9D%84-%EB%A8%BC%EC%A0%80-%EA%B3%B5%EA%B0%9C%ED%95%98%EA%B3%A0-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EC%A7%88%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90-%EB%B6%99%EC%9D%BC-AI%EB%A5%BC-%EC%A0%95%ED%95%98%EA%B8%B0) | [@neosiureu](https://velog.io/@neosiureu) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
