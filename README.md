@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.01 | [실전에서 유용한 표준 라이브러리](https://velog.io/@tasker_dev/%EC%8B%A4%EC%A0%84%EC%97%90%EC%84%9C-%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%91%9C%EC%A4%80-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC) | [@tasker_dev](https://velog.io/@tasker_dev) |
-| 2026.12.01 | [**글로벌 아이비 추출물 시장, 2034년까지 5,896만 달러 규모 도달 전망, 연평균 성장률(CAGR) 3.8% 기록**](https://velog.io/@arkhit24/%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%95%84%EC%9D%B4%EB%B9%84-%EC%B6%94%EC%B6%9C%EB%AC%BC-%EC%8B%9C%EC%9E%A5-2034%EB%85%84%EA%B9%8C%EC%A7%80-5896%EB%A7%8C-%EB%8B%AC%EB%9F%AC-%EA%B7%9C%EB%AA%A8-%EB%8F%84%EB%8B%AC-%EC%A0%84%EB%A7%9D-%EC%97%B0%ED%8F%89%EA%B7%A0-%EC%84%B1%EC%9E%A5%EB%A5%A0CAGR-3.8-%EA%B8%B0%EB%A1%9D) | [@arkhit24](https://velog.io/@arkhit24) |
-| 2026.12.01 | [클로드 코드 멀티에이전트 팀 가이드](https://velog.io/@mi_nini/%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%BD%94%EB%93%9C-%EB%A9%80%ED%8B%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%8C%80-%EA%B0%80%EC%9D%B4%EB%93%9C) | [@mi_nini](https://velog.io/@mi_nini) |
-| 2026.12.01 | [LLM 라우터란? 모든 AI 요청에 같은 모델을 쓸 필요는 없습니다](https://velog.io/@911f909000/LLM-%EB%9D%BC%EC%9A%B0%ED%84%B0%EB%9E%80-%EB%AA%A8%EB%93%A0-AI-%EC%9A%94%EC%B2%AD%EC%97%90-%EA%B0%99%EC%9D%80-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%93%B8-%ED%95%84%EC%9A%94%EB%8A%94-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4) | [@911f909000](https://velog.io/@911f909000) |
-| 2026.12.01 | [react \| 폼 다루기](https://velog.io/@cochocho/react-%ED%8F%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0) | [@cochocho](https://velog.io/@cochocho) |
-| 2026.12.01 | [20_판단 기준을 먼저 공개하고 처음 보는 질문으로 사이트에 붙일 AI를 정하기](https://velog.io/@neosiureu/20%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80%EC%9D%84-%EB%A8%BC%EC%A0%80-%EA%B3%B5%EA%B0%9C%ED%95%98%EA%B3%A0-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EC%A7%88%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90-%EB%B6%99%EC%9D%BC-AI%EB%A5%BC-%EC%A0%95%ED%95%98%EA%B8%B0) | [@neosiureu](https://velog.io/@neosiureu) |
+| 2026.12.02 | [장거리 RFID 모듈 시장은 2033년까지 연평균 12.1%의 성장률을 기록할 것으로 예상됩니다.](https://velog.io/@sheetal23/%EC%9E%A5%EA%B1%B0%EB%A6%AC-RFID-%EB%AA%A8%EB%93%88-%EC%8B%9C%EC%9E%A5%EC%9D%80-2033%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-12.1%EC%9D%98-%EC%84%B1%EC%9E%A5%EB%A5%A0%EC%9D%84-%EA%B8%B0%EB%A1%9D%ED%95%A0-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%98%88%EC%83%81%EB%90%A9%EB%8B%88%EB%8B%A4) | [@sheetal23](https://velog.io/@sheetal23) |
+| 2026.12.02 | [Prettier 설정 가이드](https://velog.io/@ohmry/Prettier-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C) | [@ohmry](https://velog.io/@ohmry) |
+| 2026.12.02 | [SQL 서브쿼리](https://velog.io/@venus00/SQL-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC) | [@venus00](https://velog.io/@venus00) |
+| 2026.12.02 | [[LG CNS 7기] 27일차 TIL](https://velog.io/@lbg209/27) | [@lbg209](https://velog.io/@lbg209) |
+| 2026.12.02 | [[아이펠 AI에이전트 부트캠프] 프롬프트엔지니어링 4장 다양한 하네스 만나보기 - n8n과 OpenClaw로 "누가 다음 행동을 정했나"와 실행 기록 읽기](https://velog.io/@gkerala/%EC%95%84%EC%9D%B4%ED%8E%A0-AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B6%80%ED%8A%B8%EC%BA%A0%ED%94%84-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-4%EC%9E%A5-%EB%8B%A4%EC%96%91%ED%95%9C-%ED%95%98%EB%84%A4%EC%8A%A4-%EB%A7%8C%EB%82%98%EB%B3%B4%EA%B8%B0-n8n%EA%B3%BC-OpenClaw%EB%A1%9C-%EB%88%84%EA%B0%80-%EB%8B%A4%EC%9D%8C-%ED%96%89%EB%8F%99%EC%9D%84-%EC%A0%95%ED%96%88%EB%82%98-%EC%99%80-%EC%8B%A4%ED%96%89-%EA%B8%B0%EB%A1%9D-%EC%9D%BD%EA%B8%B0) | [@gkerala](https://velog.io/@gkerala) |
+| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
