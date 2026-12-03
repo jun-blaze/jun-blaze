@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.02 | [장거리 RFID 모듈 시장은 2033년까지 연평균 12.1%의 성장률을 기록할 것으로 예상됩니다.](https://velog.io/@sheetal23/%EC%9E%A5%EA%B1%B0%EB%A6%AC-RFID-%EB%AA%A8%EB%93%88-%EC%8B%9C%EC%9E%A5%EC%9D%80-2033%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-12.1%EC%9D%98-%EC%84%B1%EC%9E%A5%EB%A5%A0%EC%9D%84-%EA%B8%B0%EB%A1%9D%ED%95%A0-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%98%88%EC%83%81%EB%90%A9%EB%8B%88%EB%8B%A4) | [@sheetal23](https://velog.io/@sheetal23) |
-| 2026.12.02 | [Prettier 설정 가이드](https://velog.io/@ohmry/Prettier-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C) | [@ohmry](https://velog.io/@ohmry) |
-| 2026.12.02 | [SQL 서브쿼리](https://velog.io/@venus00/SQL-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC) | [@venus00](https://velog.io/@venus00) |
-| 2026.12.02 | [[LG CNS 7기] 27일차 TIL](https://velog.io/@lbg209/27) | [@lbg209](https://velog.io/@lbg209) |
-| 2026.12.02 | [[아이펠 AI에이전트 부트캠프] 프롬프트엔지니어링 4장 다양한 하네스 만나보기 - n8n과 OpenClaw로 "누가 다음 행동을 정했나"와 실행 기록 읽기](https://velog.io/@gkerala/%EC%95%84%EC%9D%B4%ED%8E%A0-AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B6%80%ED%8A%B8%EC%BA%A0%ED%94%84-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-4%EC%9E%A5-%EB%8B%A4%EC%96%91%ED%95%9C-%ED%95%98%EB%84%A4%EC%8A%A4-%EB%A7%8C%EB%82%98%EB%B3%B4%EA%B8%B0-n8n%EA%B3%BC-OpenClaw%EB%A1%9C-%EB%88%84%EA%B0%80-%EB%8B%A4%EC%9D%8C-%ED%96%89%EB%8F%99%EC%9D%84-%EC%A0%95%ED%96%88%EB%82%98-%EC%99%80-%EC%8B%A4%ED%96%89-%EA%B8%B0%EB%A1%9D-%EC%9D%BD%EA%B8%B0) | [@gkerala](https://velog.io/@gkerala) |
+| 2026.12.03 | [[DXStudy - DirectX 11] - Render to Texture](https://velog.io/@elvpfhhrm/DXStudy-DirectX-11-Render-to-Texture) | [@elvpfhhrm](https://velog.io/@elvpfhhrm) |
+| 2026.12.03 | [mini GPT 만들기 전에 정리하는 LLM 동작 원리](https://velog.io/@pinn99u/mini-GPT-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A0%84%EC%97%90-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8A%94-LLM-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC) | [@pinn99u](https://velog.io/@pinn99u) |
 | 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
+| 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
+| 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
+| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
