@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.03 | [[DXStudy - DirectX 11] - Render to Texture](https://velog.io/@elvpfhhrm/DXStudy-DirectX-11-Render-to-Texture) | [@elvpfhhrm](https://velog.io/@elvpfhhrm) |
-| 2026.12.03 | [mini GPT 만들기 전에 정리하는 LLM 동작 원리](https://velog.io/@pinn99u/mini-GPT-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A0%84%EC%97%90-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8A%94-LLM-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC) | [@pinn99u](https://velog.io/@pinn99u) |
-| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
-| 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
-| 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
-| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
+| 2026.12.04 | [Sentence Transformers를 활용한 Cross-encoder Fine-tuning](https://velog.io/@devsanghyuk/Cross-encoder-Fine-tuning) | [@devsanghyuk](https://velog.io/@devsanghyuk) |
+| 2026.12.04 | [1.7.6 업데이트](https://velog.io/@yt8735/1.7.6-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
+| 2026.12.04 | [루아흐 팝업 성경 출애굽기 2.1 업데이트](https://velog.io/@yt8735/%EB%A3%A8%EC%95%84%ED%9D%90-%ED%8C%9D%EC%97%85-%EC%84%B1%EA%B2%BD-%EC%B6%9C%EC%95%A0%EA%B5%BD%EA%B8%B0-2.1-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
+| 2026.12.04 | [『IT 엔지니어를 위한 네트워크 입문』(8장)](https://velog.io/@heejun0911/%E3%80%8EIT-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%9E%85%EB%AC%B8%E3%80%8F8%EC%9E%A5) | [@heejun0911](https://velog.io/@heejun0911) |
+| 2026.12.04 | [[LG CNS 7기] 29일차 TIL](https://velog.io/@lbg209/29) | [@lbg209](https://velog.io/@lbg209) |
+| 2026.12.04 | [ONNX와 INT8 양자화를 활용한 모델 추론 최적화](https://velog.io/@devsanghyuk/ONNX-INT8-Quantization) | [@devsanghyuk](https://velog.io/@devsanghyuk) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
