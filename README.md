@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.04 | [Sentence Transformers를 활용한 Cross-encoder Fine-tuning](https://velog.io/@devsanghyuk/Cross-encoder-Fine-tuning) | [@devsanghyuk](https://velog.io/@devsanghyuk) |
-| 2026.12.04 | [1.7.6 업데이트](https://velog.io/@yt8735/1.7.6-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
-| 2026.12.04 | [루아흐 팝업 성경 출애굽기 2.1 업데이트](https://velog.io/@yt8735/%EB%A3%A8%EC%95%84%ED%9D%90-%ED%8C%9D%EC%97%85-%EC%84%B1%EA%B2%BD-%EC%B6%9C%EC%95%A0%EA%B5%BD%EA%B8%B0-2.1-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
-| 2026.12.04 | [『IT 엔지니어를 위한 네트워크 입문』(8장)](https://velog.io/@heejun0911/%E3%80%8EIT-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%9E%85%EB%AC%B8%E3%80%8F8%EC%9E%A5) | [@heejun0911](https://velog.io/@heejun0911) |
-| 2026.12.04 | [[LG CNS 7기] 29일차 TIL](https://velog.io/@lbg209/29) | [@lbg209](https://velog.io/@lbg209) |
-| 2026.12.04 | [ONNX와 INT8 양자화를 활용한 모델 추론 최적화](https://velog.io/@devsanghyuk/ONNX-INT8-Quantization) | [@devsanghyuk](https://velog.io/@devsanghyuk) |
+| 2026.12.05 | [[Claude 프롬프트] 프롬프트 인젝션 방어와 거절(refusal) 처리](https://velog.io/@jun2k5/prompt-15-injection) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.05 | [[Claude 프롬프트] 요약·변환 프롬프트: 독자, 길이, 빠뜨리면 안 되는 것](https://velog.io/@jun2k5/prompt-14-summarize) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.05 | [[Claude 프롬프트] 분류·추출 프롬프트: 레이블 정의와 경계 사례](https://velog.io/@jun2k5/prompt-13-classify-extract) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.05 | [[CMake 07] - 타깃 생성](https://velog.io/@gyulari/CMake-07-%ED%83%80%EA%B9%83-%EC%83%9D%EC%84%B1) | [@gyulari](https://velog.io/@gyulari) |
+| 2026.12.05 | [[Claude 프롬프트] 환각 줄이기: 모른다고 말하게 하고, 답이 갈리면 사람에게](https://velog.io/@jun2k5/prompt-12-hallucination) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
