@@ -81,11 +81,11 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.05 | [[Claude 프롬프트] 프롬프트 인젝션 방어와 거절(refusal) 처리](https://velog.io/@jun2k5/prompt-15-injection) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.12.05 | [[Claude 프롬프트] 요약·변환 프롬프트: 독자, 길이, 빠뜨리면 안 되는 것](https://velog.io/@jun2k5/prompt-14-summarize) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.12.05 | [[Claude 프롬프트] 분류·추출 프롬프트: 레이블 정의와 경계 사례](https://velog.io/@jun2k5/prompt-13-classify-extract) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.12.05 | [[CMake 07] - 타깃 생성](https://velog.io/@gyulari/CMake-07-%ED%83%80%EA%B9%83-%EC%83%9D%EC%84%B1) | [@gyulari](https://velog.io/@gyulari) |
-| 2026.12.05 | [[Claude 프롬프트] 환각 줄이기: 모른다고 말하게 하고, 답이 갈리면 사람에게](https://velog.io/@jun2k5/prompt-12-hallucination) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.05 | [이기적 유전자: 불멸의 유전자](https://velog.io/@gowun_jeong/%EC%9D%B4%EA%B8%B0%EC%A0%81-%EC%9C%A0%EC%A0%84%EC%9E%90-%EB%B6%88%EB%A9%B8%EC%9D%98-%EC%9C%A0%EC%A0%84%EC%9E%90) | [@gowun_jeong](https://velog.io/@gowun_jeong) |
+| 2026.12.05 | [[iOS] Wi-Fi에서만 업로드가 실패한다면: 계층으로 원인 좁히기](https://velog.io/@jxxnnee/iOS-Wi-Fi%EC%97%90%EC%84%9C%EB%A7%8C-%EC%97%85%EB%A1%9C%EB%93%9C%EA%B0%80-%EC%8B%A4%ED%8C%A8%ED%95%9C%EB%8B%A4%EB%A9%B4-%EA%B3%84%EC%B8%B5%EC%9C%BC%EB%A1%9C-%EC%9B%90%EC%9D%B8-%EC%A2%81%ED%9E%88%EA%B8%B0) | [@jxxnnee](https://velog.io/@jxxnnee) |
+| 2026.12.05 | [AI 용어](https://velog.io/@wooni/AI-%EC%9A%A9%EC%96%B4) | [@wooni](https://velog.io/@wooni) |
+| 2026.12.05 | [임베디드 리눅스 커널 프로그래밍(1)](https://velog.io/@mj3876/%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BB%A4%EB%84%90-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D) | [@mj3876](https://velog.io/@mj3876) |
+| 2026.12.05 | [Pandoc 자리에 Weavon 링크 걸기 전에 확인할 차이](https://velog.io/@firefox1234123/Pandoc-%EC%9E%90%EB%A6%AC%EC%97%90-Weavon-%EB%A7%81%ED%81%AC-%EA%B1%B8%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%A0-%EC%B0%A8%EC%9D%B4) | [@firefox1234123](https://velog.io/@firefox1234123) |
 | 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 <!-- VELOG:END -->
 
