@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.05 | [이기적 유전자: 불멸의 유전자](https://velog.io/@gowun_jeong/%EC%9D%B4%EA%B8%B0%EC%A0%81-%EC%9C%A0%EC%A0%84%EC%9E%90-%EB%B6%88%EB%A9%B8%EC%9D%98-%EC%9C%A0%EC%A0%84%EC%9E%90) | [@gowun_jeong](https://velog.io/@gowun_jeong) |
-| 2026.12.05 | [[iOS] Wi-Fi에서만 업로드가 실패한다면: 계층으로 원인 좁히기](https://velog.io/@jxxnnee/iOS-Wi-Fi%EC%97%90%EC%84%9C%EB%A7%8C-%EC%97%85%EB%A1%9C%EB%93%9C%EA%B0%80-%EC%8B%A4%ED%8C%A8%ED%95%9C%EB%8B%A4%EB%A9%B4-%EA%B3%84%EC%B8%B5%EC%9C%BC%EB%A1%9C-%EC%9B%90%EC%9D%B8-%EC%A2%81%ED%9E%88%EA%B8%B0) | [@jxxnnee](https://velog.io/@jxxnnee) |
-| 2026.12.05 | [AI 용어](https://velog.io/@wooni/AI-%EC%9A%A9%EC%96%B4) | [@wooni](https://velog.io/@wooni) |
-| 2026.12.05 | [임베디드 리눅스 커널 프로그래밍(1)](https://velog.io/@mj3876/%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BB%A4%EB%84%90-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D) | [@mj3876](https://velog.io/@mj3876) |
-| 2026.12.05 | [Pandoc 자리에 Weavon 링크 걸기 전에 확인할 차이](https://velog.io/@firefox1234123/Pandoc-%EC%9E%90%EB%A6%AC%EC%97%90-Weavon-%EB%A7%81%ED%81%AC-%EA%B1%B8%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%A0-%EC%B0%A8%EC%9D%B4) | [@firefox1234123](https://velog.io/@firefox1234123) |
-| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
+| 2026.12.05 | [유기한 노션 탐방](https://velog.io/@martin-han/%EC%9C%A0%EA%B8%B0%ED%95%9C-%EB%85%B8%EC%85%98-%ED%83%90%EB%B0%A9) | [@martin-han](https://velog.io/@martin-han) |
+| 2026.12.05 | [[프로젝트] Local LLM + RAG + LangChain을 활용한 Notion 검색 에이전트 개발](https://velog.io/@jeongminji4490/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Local-LLM-RAG-LangChain%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-Notion-%EA%B2%80%EC%83%89-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C) | [@jeongminji4490](https://velog.io/@jeongminji4490) |
+| 2026.12.05 | [산타는 올해도 오시는가 — 고용 충격과 AI 거품 사이에서 (261205)](https://velog.io/@wonterry/%EC%82%B0%ED%83%80%EB%8A%94-%EC%98%AC%ED%95%B4%EB%8F%84-%EC%98%A4%EC%8B%9C%EB%8A%94%EA%B0%80-%EA%B3%A0%EC%9A%A9-%EC%B6%A9%EA%B2%A9%EA%B3%BC-AI-%EA%B1%B0%ED%92%88-%EC%82%AC%EC%9D%B4%EC%97%90%EC%84%9C-261205) | [@wonterry](https://velog.io/@wonterry) |
+| 2026.12.05 | [물류 지식 기록](https://velog.io/@martin-han/%EB%AC%BC%EB%A5%98-%EC%A7%80%EC%8B%9D-%EA%B8%B0%EB%A1%9D) | [@martin-han](https://velog.io/@martin-han) |
+| 2026.12.05 | [분야 상관없이 웹사이트·웹앱·모바일 앱·자동화까지 전부 만들어 드립니다](https://velog.io/@cms3571/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%B6%80%ED%84%B0-%EC%9B%B9%EC%95%B1%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9CiOS-%EC%95%B1%EA%B9%8C%EC%A7%80-%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0-%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80-%ED%95%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%A7%A1%EC%95%84-%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4) | [@cms3571](https://velog.io/@cms3571) |
+| 2026.12.05 | [큐시즘 34기, 전시회를 마치다](https://velog.io/@jjuyaluv0608/%ED%81%90%EC%8B%9C%EC%A6%98-34%EA%B8%B0-%EC%A0%84%EC%8B%9C%ED%9A%8C%EB%A5%BC-%EB%A7%88%EC%B9%98%EB%8B%A4) | [@jjuyaluv0608](https://velog.io/@jjuyaluv0608) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
