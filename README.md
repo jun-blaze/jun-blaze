@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.06 | [외부 API 쿼터가 소진돼도 장소 설명 생성 작업을 되살릴 수 있게](https://velog.io/@yangjiae12/%EC%99%B8%EB%B6%80-API-%EC%BF%BC%ED%84%B0%EA%B0%80-%EC%86%8C%EC%A7%84%EB%8F%BC%EB%8F%84-%EC%9E%A5%EC%86%8C-%EC%84%A4%EB%AA%85-%EC%83%9D%EC%84%B1-%EC%9E%91%EC%97%85%EC%9D%84-%EB%90%98%EC%82%B4%EB%A6%B4-%EC%88%98-%EC%9E%88%EA%B2%8C) | [@yangjiae12](https://velog.io/@yangjiae12) |
-| 2026.12.06 | [데이터 엔지니어 면접 정리 — Airflow 3,000개 DAG 전환, Spark OOM, SQL 윈도우 함수](https://velog.io/@deinterview/de-interview-notes-spark-oom-sql-window) | [@deinterview](https://velog.io/@deinterview) |
-| 2026.12.06 | [[LeetCode] Minimum Operation to Exceed Threshold Value I](https://velog.io/@ardan0128/LeetCode-Minimum-Operation-to-Exceed-Threshold-Value-I) | [@ardan0128](https://velog.io/@ardan0128) |
-| 2026.12.06 | [[프롬프트 해킹 방어] 적응형 공격을 전제로 한 평가와 점검표](https://velog.io/@jun2k5/phd-19-adaptive-eval) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.12.06 | [[프롬프트 해킹 방어] 공격 세트로 회귀 테스트 만들기](https://velog.io/@jun2k5/phd-18-attack-suite) | [@jun2k5](https://velog.io/@jun2k5) |
-| 2026.12.06 | [[프롬프트 해킹 방어] 로깅과 탐지: 카나리 문자열과 감사 로그](https://velog.io/@jun2k5/phd-17-canary-log) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.06 | [[스나이퍼팩토리 x 카카오클라우드 AIaaS] 15주차 - PostgreSQL·MongoDB·Firestore 비교, 검출기와 TrOCR 파이프라인 이해하기](https://velog.io/@ddingddong9/%EC%8A%A4%EB%82%98%EC%9D%B4%ED%8D%BC%ED%8C%A9%ED%86%A0%EB%A6%AC-x-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-AIaaS-15%EC%A3%BC%EC%B0%A8-PostgreSQLMongoDBFirestore-%EB%B9%84%EA%B5%90-%EA%B2%80%EC%B6%9C%EA%B8%B0%EC%99%80-TrOCR-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0) | [@ddingddong9](https://velog.io/@ddingddong9) |
+| 2026.12.06 | [데이터 과학을 위한 통계_Chapter3_(9)](https://velog.io/@ae_isong/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B3%BC%ED%95%99%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%86%B5%EA%B3%84Chapter3-9) | [@ae_isong](https://velog.io/@ae_isong) |
+| 2026.12.06 | [최신 백엔드 기술](https://velog.io/@sisu1999/%EC%B5%9C%EC%8B%A0-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0) | [@sisu1999](https://velog.io/@sisu1999) |
+| 2026.12.06 | [React Native 시작하기: Expo 앱 배포 방식 정리 (스토어 vs OTA)](https://velog.io/@ymh20804/React-Native-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Expo-%EC%95%B1-%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EC%8B%9D-%EC%A0%95%EB%A6%AC-%EC%8A%A4%ED%86%A0%EC%96%B4-vs-OTA) | [@ymh20804](https://velog.io/@ymh20804) |
+| 2026.12.06 | [[NCAI-KNDA] 06. SIDE-B P0 전투 구현 (M1 완료 → M2·M3) + 사이트 리뉴얼](https://velog.io/@ev10422/NCAI-KNDA-06.-SIDE-B-P0-%EC%A0%84%ED%88%AC-%EA%B5%AC%ED%98%84-M1-%EC%99%84%EB%A3%8C-M2M3-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EB%89%B4%EC%96%BC) | [@ev10422](https://velog.io/@ev10422) |
+| 2026.12.06 | [API 게이트웨이](https://velog.io/@atory0206/API-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4) | [@atory0206](https://velog.io/@atory0206) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
