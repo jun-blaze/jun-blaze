@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.06 | [[스나이퍼팩토리 x 카카오클라우드 AIaaS] 15주차 - PostgreSQL·MongoDB·Firestore 비교, 검출기와 TrOCR 파이프라인 이해하기](https://velog.io/@ddingddong9/%EC%8A%A4%EB%82%98%EC%9D%B4%ED%8D%BC%ED%8C%A9%ED%86%A0%EB%A6%AC-x-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-AIaaS-15%EC%A3%BC%EC%B0%A8-PostgreSQLMongoDBFirestore-%EB%B9%84%EA%B5%90-%EA%B2%80%EC%B6%9C%EA%B8%B0%EC%99%80-TrOCR-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0) | [@ddingddong9](https://velog.io/@ddingddong9) |
-| 2026.12.06 | [데이터 과학을 위한 통계_Chapter3_(9)](https://velog.io/@ae_isong/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B3%BC%ED%95%99%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%86%B5%EA%B3%84Chapter3-9) | [@ae_isong](https://velog.io/@ae_isong) |
-| 2026.12.06 | [최신 백엔드 기술](https://velog.io/@sisu1999/%EC%B5%9C%EC%8B%A0-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0) | [@sisu1999](https://velog.io/@sisu1999) |
-| 2026.12.06 | [React Native 시작하기: Expo 앱 배포 방식 정리 (스토어 vs OTA)](https://velog.io/@ymh20804/React-Native-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-Expo-%EC%95%B1-%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EC%8B%9D-%EC%A0%95%EB%A6%AC-%EC%8A%A4%ED%86%A0%EC%96%B4-vs-OTA) | [@ymh20804](https://velog.io/@ymh20804) |
-| 2026.12.06 | [[NCAI-KNDA] 06. SIDE-B P0 전투 구현 (M1 완료 → M2·M3) + 사이트 리뉴얼](https://velog.io/@ev10422/NCAI-KNDA-06.-SIDE-B-P0-%EC%A0%84%ED%88%AC-%EA%B5%AC%ED%98%84-M1-%EC%99%84%EB%A3%8C-M2M3-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EB%89%B4%EC%96%BC) | [@ev10422](https://velog.io/@ev10422) |
-| 2026.12.06 | [API 게이트웨이](https://velog.io/@atory0206/API-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4) | [@atory0206](https://velog.io/@atory0206) |
+| 2026.12.07 | [[통계] 표본조사·기대값·이항분포 — 천만 명이 틀리고 천오백 명이 맞았다](https://velog.io/@tchoco313/%ED%86%B5%EA%B3%84-%ED%91%9C%EB%B3%B8%EC%A1%B0%EC%82%AC-%EA%B8%B0%EB%8C%80%EA%B0%92-%EC%9D%B4%ED%95%AD%EB%B6%84%ED%8F%AC-%EC%B2%9C%EB%A7%8C-%EB%AA%85%EC%9D%B4-%ED%8B%80%EB%A6%AC%EA%B3%A0-%EC%B2%9C%EC%98%A4%EB%B0%B1-%EB%AA%85%EC%9D%B4-%EB%A7%9E%EC%95%98%EB%8B%A4) | [@tchoco313](https://velog.io/@tchoco313) |
+| 2026.12.07 | [[백엔드] HashMap에 null을 넣으면 getOrDefault는 왜 기본값을 돌려주지 않을까?](https://velog.io/@mynolee/java-map-getordefault-null-mapping) | [@mynolee](https://velog.io/@mynolee) |
+| 2026.12.07 | [직원 여러 명이 고객 장부를 함께 쓸 때 먼저 정해 둘 5가지](https://velog.io/@storymap/%EC%A7%81%EC%9B%90-%EC%97%AC%EB%9F%AC-%EB%AA%85%EC%9D%B4-%EA%B3%A0%EA%B0%9D-%EC%9E%A5%EB%B6%80%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%93%B8-%EB%95%8C-%EB%A8%BC%EC%A0%80-%EC%A0%95%ED%95%B4-%EB%91%98-5%EA%B0%80%EC%A7%80) | [@storymap](https://velog.io/@storymap) |
+| 2026.12.07 | [[마켓랩 모의투자 일지] 2026-12-06 휴장일의 기록, 예약과 적용을 다시 구분하다](https://velog.io/@kkd9013/marketlab-paper-2026-12-06) | [@kkd9013](https://velog.io/@kkd9013) |
+| 2026.12.07 | [잇다 - Itda](https://velog.io/@bs529/%EC%9E%87%EB%8B%A4-Itda) | [@bs529](https://velog.io/@bs529) |
+| 2026.12.07 | [ISP(Image Signal Processor) 기초 — 카메라 센서의 RAW 영상이 보정되는 핵심 파이프라인](https://velog.io/@mogaeso/ISPImage-Signal-Processor-%EA%B8%B0%EC%B4%88-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%84%BC%EC%84%9C%EC%9D%98-RAW-%EC%98%81%EC%83%81%EC%9D%B4-%EB%B3%B4%EC%A0%95%EB%90%98%EB%8A%94-%ED%95%B5%EC%8B%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8) | [@mogaeso](https://velog.io/@mogaeso) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
