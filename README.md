@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.06 | [[텍스트 전처리] 단어 빈도·워드클라우드 — 걸러낸 토큰을 세고 그리기까지](https://velog.io/@tchoco313/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%A0%84%EC%B2%98%EB%A6%AC-%EB%8B%A8%EC%96%B4-%EB%B9%88%EB%8F%84-%EC%9B%8C%EB%93%9C%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EA%B1%B8%EB%9F%AC%EB%82%B8-%ED%86%A0%ED%81%B0%EC%9D%84-%EC%84%B8%EA%B3%A0-%EA%B7%B8%EB%A6%AC%EA%B8%B0%EA%B9%8C%EC%A7%80) | [@tchoco313](https://velog.io/@tchoco313) |
-| 2026.12.06 | [[CS] Arrays.binarySearch()는 왜 같은 값의 첫 위치를 보장하지 않을까?](https://velog.io/@mynolee/java-arrays-binary-search-lower-bound) | [@mynolee](https://velog.io/@mynolee) |
-| 2026.12.06 | [RTSP와 RTP/RTCP 스트리밍 원리 — IP 카메라 영상이 뷰어·NVR로 전달되는 흐름](https://velog.io/@mogaeso/RTSP%EC%99%80-RTPRTCP-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%9B%90%EB%A6%AC-IP-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%98%81%EC%83%81%EC%9D%B4-%EB%B7%B0%EC%96%B4NVR%EB%A1%9C-%EC%A0%84%EB%8B%AC%EB%90%98%EB%8A%94-%ED%9D%90%EB%A6%84) | [@mogaeso](https://velog.io/@mogaeso) |
-| 2026.12.06 | [글 32편이 한 문단이었던 이유는 에디터가 아니라 개행 키였습니다](https://velog.io/@returncare/%EA%B8%80-32%ED%8E%B8%EC%9D%B4-%ED%95%9C-%EB%AC%B8%EB%8B%A8%EC%9D%B4%EC%97%88%EB%8D%98-%EC%9D%B4%EC%9C%A0%EB%8A%94-%EC%97%90%EB%94%94%ED%84%B0%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EA%B0%9C%ED%96%89-%ED%82%A4%EC%98%80%EC%8A%B5%EB%8B%88%EB%8B%A4) | [@returncare](https://velog.io/@returncare) |
-| 2026.12.06 | [아마존, AI 장난감이 아이에게 "칼 찾는 법"·성적인 내용 알려준 사실 드러나자 판매 규정 강화](https://velog.io/@bbzjun/%EC%95%84%EB%A7%88%EC%A1%B4-ai-%EC%9E%A5%EB%82%9C%EA%B0%90%EC%9D%B4-%EC%95%84%EC%9D%B4%EC%97%90%EA%B2%8C-%EC%B9%BC-%EC%B0%BE%EB%8A%94-%EB%B2%95%EC%84%B1%EC%A0%81%EC%9D%B8-%EB%82%B4%EC%9A%A9-%EC%95%8C%EB%A0%A4%EC%A4%80-%EC%82%AC%EC%8B%A4-%EB%93%9C%EB%9F%AC%EB%82%98%EC%9E%90-%ED%8C%90%EB%A7%A4-%EA%B7%9C%EC%A0%95-%EA%B0%95%ED%99%94-2026-12-05) | [@bbzjun](https://velog.io/@bbzjun) |
-| 2026.12.06 | [젠슨 황, 美상원 청문회서 "엔비디아 칩, 중국으로 밀반입된 것으로 보인다" 첫 인정](https://velog.io/@bbzjun/%EC%A0%A0%EC%8A%A8-%ED%99%A9-%E7%BE%8E%EC%83%81%EC%9B%90-%EC%B2%AD%EB%AC%B8%ED%9A%8C%EC%84%9C-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EC%B9%A9-%EC%A4%91%EA%B5%AD%EC%9C%BC%EB%A1%9C-%EB%B0%80%EB%B0%98%EC%9E%85%EB%90%9C-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EB%B3%B4%EC%9D%B8%EB%8B%A4-%EC%B2%AB-%EC%9D%B8%EC%A0%95-2026-12-05) | [@bbzjun](https://velog.io/@bbzjun) |
+| 2026.12.06 | [외부 API 쿼터가 소진돼도 장소 설명 생성 작업을 되살릴 수 있게](https://velog.io/@yangjiae12/%EC%99%B8%EB%B6%80-API-%EC%BF%BC%ED%84%B0%EA%B0%80-%EC%86%8C%EC%A7%84%EB%8F%BC%EB%8F%84-%EC%9E%A5%EC%86%8C-%EC%84%A4%EB%AA%85-%EC%83%9D%EC%84%B1-%EC%9E%91%EC%97%85%EC%9D%84-%EB%90%98%EC%82%B4%EB%A6%B4-%EC%88%98-%EC%9E%88%EA%B2%8C) | [@yangjiae12](https://velog.io/@yangjiae12) |
+| 2026.12.06 | [데이터 엔지니어 면접 정리 — Airflow 3,000개 DAG 전환, Spark OOM, SQL 윈도우 함수](https://velog.io/@deinterview/de-interview-notes-spark-oom-sql-window) | [@deinterview](https://velog.io/@deinterview) |
+| 2026.12.06 | [[LeetCode] Minimum Operation to Exceed Threshold Value I](https://velog.io/@ardan0128/LeetCode-Minimum-Operation-to-Exceed-Threshold-Value-I) | [@ardan0128](https://velog.io/@ardan0128) |
+| 2026.12.06 | [[프롬프트 해킹 방어] 적응형 공격을 전제로 한 평가와 점검표](https://velog.io/@jun2k5/phd-19-adaptive-eval) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.06 | [[프롬프트 해킹 방어] 공격 세트로 회귀 테스트 만들기](https://velog.io/@jun2k5/phd-18-attack-suite) | [@jun2k5](https://velog.io/@jun2k5) |
+| 2026.12.06 | [[프롬프트 해킹 방어] 로깅과 탐지: 카나리 문자열과 감사 로그](https://velog.io/@jun2k5/phd-17-canary-log) | [@jun2k5](https://velog.io/@jun2k5) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
