@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.07 | [[통계] 표본조사·기대값·이항분포 — 천만 명이 틀리고 천오백 명이 맞았다](https://velog.io/@tchoco313/%ED%86%B5%EA%B3%84-%ED%91%9C%EB%B3%B8%EC%A1%B0%EC%82%AC-%EA%B8%B0%EB%8C%80%EA%B0%92-%EC%9D%B4%ED%95%AD%EB%B6%84%ED%8F%AC-%EC%B2%9C%EB%A7%8C-%EB%AA%85%EC%9D%B4-%ED%8B%80%EB%A6%AC%EA%B3%A0-%EC%B2%9C%EC%98%A4%EB%B0%B1-%EB%AA%85%EC%9D%B4-%EB%A7%9E%EC%95%98%EB%8B%A4) | [@tchoco313](https://velog.io/@tchoco313) |
-| 2026.12.07 | [[백엔드] HashMap에 null을 넣으면 getOrDefault는 왜 기본값을 돌려주지 않을까?](https://velog.io/@mynolee/java-map-getordefault-null-mapping) | [@mynolee](https://velog.io/@mynolee) |
-| 2026.12.07 | [직원 여러 명이 고객 장부를 함께 쓸 때 먼저 정해 둘 5가지](https://velog.io/@storymap/%EC%A7%81%EC%9B%90-%EC%97%AC%EB%9F%AC-%EB%AA%85%EC%9D%B4-%EA%B3%A0%EA%B0%9D-%EC%9E%A5%EB%B6%80%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%93%B8-%EB%95%8C-%EB%A8%BC%EC%A0%80-%EC%A0%95%ED%95%B4-%EB%91%98-5%EA%B0%80%EC%A7%80) | [@storymap](https://velog.io/@storymap) |
-| 2026.12.07 | [[마켓랩 모의투자 일지] 2026-12-06 휴장일의 기록, 예약과 적용을 다시 구분하다](https://velog.io/@kkd9013/marketlab-paper-2026-12-06) | [@kkd9013](https://velog.io/@kkd9013) |
-| 2026.12.07 | [잇다 - Itda](https://velog.io/@bs529/%EC%9E%87%EB%8B%A4-Itda) | [@bs529](https://velog.io/@bs529) |
-| 2026.12.07 | [ISP(Image Signal Processor) 기초 — 카메라 센서의 RAW 영상이 보정되는 핵심 파이프라인](https://velog.io/@mogaeso/ISPImage-Signal-Processor-%EA%B8%B0%EC%B4%88-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%84%BC%EC%84%9C%EC%9D%98-RAW-%EC%98%81%EC%83%81%EC%9D%B4-%EB%B3%B4%EC%A0%95%EB%90%98%EB%8A%94-%ED%95%B5%EC%8B%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8) | [@mogaeso](https://velog.io/@mogaeso) |
+| 2026.12.07 | [(DEV-DIARY🎉) Prisma some, 공책이 많아도 내가 찜한 것만 어떻게 고를까? 💗](https://velog.io/@wonpro888/DEV-DIARY-Prisma-some-%EA%B3%B5%EC%B1%85%EC%9D%B4-%EB%A7%8E%EC%95%84%EB%8F%84-%EB%82%B4%EA%B0%80-%EC%B0%9C%ED%95%9C-%EA%B2%83%EB%A7%8C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B3%A0%EB%A5%BC%EA%B9%8C-dbudm10f) | [@wonpro888](https://velog.io/@wonpro888) |
+| 2026.12.07 | [가대시설계기 2장](https://velog.io/@chae_ag/%EA%B0%80%EB%8C%80%EC%8B%9C%EC%84%A4%EA%B3%84%EA%B8%B0-2%EC%9E%A5) | [@chae_ag](https://velog.io/@chae_ag) |
+| 2026.12.07 | [(DEV-DIARY🎉) PostgreSQL FOREIGN KEY RESTRICT, 댓글이 있으면 공책을 왜 지울 수 없을까? 🔒](https://velog.io/@wonpro888/DEV-DIARY-PostgreSQL-FOREIGN-KEY-RESTRICT-%EB%8C%93%EA%B8%80%EC%9D%B4-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EA%B3%B5%EC%B1%85%EC%9D%84-%EC%99%9C-%EC%A7%80%EC%9A%B8-%EC%88%98-%EC%97%86%EC%9D%84%EA%B9%8C-xa0kjxuo) | [@wonpro888](https://velog.io/@wonpro888) |
+| 2026.12.07 | [(DEV-DIARY🎉) MongoDB $jsonSchema, 양말 재고에 글자 ‘6’이 들어오면 어떻게 막을까? 🔢](https://velog.io/@wonpro888/DEV-DIARY-MongoDB-jsonSchema-%EC%96%91%EB%A7%90-%EC%9E%AC%EA%B3%A0%EC%97%90-%EA%B8%80%EC%9E%90-6%EC%9D%B4-%EB%93%A4%EC%96%B4%EC%98%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%89%EC%9D%84%EA%B9%8C) | [@wonpro888](https://velog.io/@wonpro888) |
+| 2026.12.07 | [(DEV-DIARY🎉) MongoDB bulkWrite, 양말 입고 한 건이 실패하면 나머지는 어떻게 될까? 📦](https://velog.io/@wonpro888/DEV-DIARY-MongoDB-bulkWrite-%EC%96%91%EB%A7%90-%EC%9E%85%EA%B3%A0-%ED%95%9C-%EA%B1%B4%EC%9D%B4-%EC%8B%A4%ED%8C%A8%ED%95%98%EB%A9%B4-%EB%82%98%EB%A8%B8%EC%A7%80%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%A0%EA%B9%8C-m2h74b3i) | [@wonpro888](https://velog.io/@wonpro888) |
+| 2026.12.07 | [(DEV-DIARY🎉) MongoDB $unwind, 양말 사이즈를 표에 한 줄씩 펼치려면? 📋](https://velog.io/@wonpro888/DEV-DIARY-MongoDB-unwind-%EC%96%91%EB%A7%90-%EC%82%AC%EC%9D%B4%EC%A6%88%EB%A5%BC-%ED%91%9C%EC%97%90-%ED%95%9C-%EC%A4%84%EC%94%A9-%ED%8E%BC%EC%B9%98%EB%A0%A4%EB%A9%B4-py749nyh) | [@wonpro888](https://velog.io/@wonpro888) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
