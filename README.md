@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.09 | [파파고 vs DeepL vs 몰입형 번역 vs DeepTranslate (2026): 개발자 영어 문서·2단 논문 PDF·로컬 Ollama 실전 비교](https://velog.io/@deeptranslate/papago-vs-deepl-vs-immersive-translate-vs-deeptranslate-2026) | [@deeptranslate](https://velog.io/@deeptranslate) |
-| 2026.12.09 | [설문 패널·경품 응모 자동화 세팅 후기 (프롬프트 공유)](https://velog.io/@chacha74/%EC%84%A4%EB%AC%B8-%ED%8C%A8%EB%84%90%EA%B2%BD%ED%92%88-%EC%9D%91%EB%AA%A8-%EC%9E%90%EB%8F%99%ED%99%94-%EC%84%B8%ED%8C%85-%ED%9B%84%EA%B8%B0-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-%EA%B3%B5%EC%9C%A0) | [@chacha74](https://velog.io/@chacha74) |
-| 2026.12.09 | [클로드 코드(Claude Code) 설치 방법 — 윈도우·맥, 코딩 몰라도 (2026년 12월 공식 문서 기준)](https://velog.io/@jota-kit/%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%BD%94%EB%93%9CClaude-Code-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95-%EC%9C%88%EB%8F%84%EC%9A%B0%EB%A7%A5-%EC%BD%94%EB%94%A9-%EB%AA%B0%EB%9D%BC%EB%8F%84-2026%EB%85%84-12%EC%9B%94-%EA%B3%B5%EC%8B%9D-%EB%AC%B8%EC%84%9C-%EA%B8%B0%EC%A4%80) | [@jota-kit](https://velog.io/@jota-kit) |
-| 2026.12.09 | [[14. 불충분한 인가]](https://velog.io/@jsa4021/14.-%EB%B6%88%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%B8%EA%B0%80) | [@jsa4021](https://velog.io/@jsa4021) |
-| 2026.12.09 | [다른 서비스의 로그인을 믿는 법 — 비밀값 공유 없이 Supabase 토큰을 JWKS로 검증하기](https://velog.io/@xoxoworld/%EB%8B%A4%EB%A5%B8-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9D%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9D%84-%EB%AF%BF%EB%8A%94-%EB%B2%95-%EB%B9%84%EB%B0%80%EA%B0%92-%EA%B3%B5%EC%9C%A0-%EC%97%86%EC%9D%B4-Supabase-%ED%86%A0%ED%81%B0%EC%9D%84-JWKS%EB%A1%9C-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0) | [@xoxoworld](https://velog.io/@xoxoworld) |
-| 2026.12.09 | [다른 페이지로 갔는데 게임 음악이 계속 나온다: Next.js 16 Activity와 숨겨진 iframe](https://velog.io/@zoomygames/%EB%8B%A4%EB%A5%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A1%9C-%EA%B0%94%EB%8A%94%EB%8D%B0-%EA%B2%8C%EC%9E%84-%EC%9D%8C%EC%95%85%EC%9D%B4-%EA%B3%84%EC%86%8D-%EB%82%98%EC%98%A8%EB%8B%A4-Next.js-16-Activity%EC%99%80-%EC%88%A8%EA%B2%A8%EC%A7%84-iframe-ob81bu6l) | [@zoomygames](https://velog.io/@zoomygames) |
+| 2026.12.09 | [[[홍보대행 1등업체]] 토토홍보 \| 카지노홍보 \| 커뮤니티홍보 \| 구름광고](https://velog.io/@meo1212/%ED%99%8D%EB%B3%B4%EB%8C%80%ED%96%89-1%EB%93%B1%EC%97%85%EC%B2%B4-%ED%86%A0%ED%86%A0%ED%99%8D%EB%B3%B4-%EC%B9%B4%EC%A7%80%EB%85%B8%ED%99%8D%EB%B3%B4-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0%ED%99%8D%EB%B3%B4-%EA%B5%AC%EB%A6%84%EA%B4%91%EA%B3%A0-i09mjz6b) | [@meo1212](https://velog.io/@meo1212) |
+| 2026.12.09 | [[데이터 뉴스] 파이프라인 없는 실시간 분석 LTAP & 구글 SQL 에이전트 평가법 (2026.12.09)](https://velog.io/@arsriu/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%89%B4%EC%8A%A4-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%97%86%EB%8A%94-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B6%84%EC%84%9D-LTAP-%EA%B5%AC%EA%B8%80-SQL-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%8F%89%EA%B0%80%EB%B2%95-2026.12.09) | [@arsriu](https://velog.io/@arsriu) |
+| 2026.12.09 | [오라클 클라우드로 서버 운영해 보니](https://velog.io/@eastminn/cloud) | [@eastminn](https://velog.io/@eastminn) |
+| 2026.12.09 | [C#에서 CSV를 PDF로 변환하는 방법](https://velog.io/@pilalo884/convert-csv-to-pdf-in-csharp) | [@pilalo884](https://velog.io/@pilalo884) |
+| 2026.12.09 | [AI AGENT(20261208)](https://velog.io/@ynh710/AI-AGENT20261208) | [@ynh710](https://velog.io/@ynh710) |
+| 2026.12.09 | [블루프린트로 기능을 분리해 보자](https://velog.io/@celes123owo/%EB%B8%94%EB%A3%A8%ED%94%84%EB%A6%B0%ED%8A%B8%EB%A1%9C-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EB%B6%84%EB%A6%AC%ED%95%B4-%EB%B3%B4%EC%9E%90) | [@celes123owo](https://velog.io/@celes123owo) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
