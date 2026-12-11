@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.11 | [단백질이 풍부한 간편 아침 식사 제품에 대한 수요 증가로 단백질 오트밀 컵 시장은 2036년까지 연평균 5.9% 성장하여 16억 2천만 달러에 이를 것으로 전망됩니다.](https://velog.io/@pratik/%EB%8B%A8%EB%B0%B1%EC%A7%88%EC%9D%B4-%ED%92%8D%EB%B6%80%ED%95%9C-%EA%B0%84%ED%8E%B8-%EC%95%84%EC%B9%A8-%EC%8B%9D%EC%82%AC-%EC%A0%9C%ED%92%88%EC%97%90-%EB%8C%80%ED%95%9C-%EC%88%98%EC%9A%94-%EC%A6%9D%EA%B0%80%EB%A1%9C-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EC%98%A4%ED%8A%B8%EB%B0%80-%EC%BB%B5-%EC%8B%9C%EC%9E%A5%EC%9D%80-2036%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-5.9-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-16%EC%96%B5-2%EC%B2%9C%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%A9%EB%8B%88%EB%8B%A4) | [@pratik](https://velog.io/@pratik) |
-| 2026.12.11 | [냉동 용안 시장은 가공 열대 과일 수요 증가에 힘입어 2036년까지 연평균 4.9% 성장하여 2억 890만 달러에 이를 것으로 전망됩니다.](https://velog.io/@pratik/%EB%83%89%EB%8F%99-%EC%9A%A9%EC%95%88-%EC%8B%9C%EC%9E%A5%EC%9D%80-%EA%B0%80%EA%B3%B5-%EC%97%B4%EB%8C%80-%EA%B3%BC%EC%9D%BC-%EC%88%98%EC%9A%94-%EC%A6%9D%EA%B0%80%EC%97%90-%ED%9E%98%EC%9E%85%EC%96%B4-2036%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-4.9-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-2%EC%96%B5-890%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%A9%EB%8B%88%EB%8B%A4) | [@pratik](https://velog.io/@pratik) |
-| 2026.12.11 | [전 세계 열대 과일 식재료 수요 증가에 힘입어 냉동 람부탄 시장은 2036년까지 연평균 5.9% 성장하여 3억 8,130만 달러에 이를 것으로 전망됩니다.](https://velog.io/@pratik/%EC%A0%84-%EC%84%B8%EA%B3%84-%EC%97%B4%EB%8C%80-%EA%B3%BC%EC%9D%BC-%EC%8B%9D%EC%9E%AC%EB%A3%8C-%EC%88%98%EC%9A%94-%EC%A6%9D%EA%B0%80%EC%97%90-%ED%9E%98%EC%9E%85%EC%96%B4-%EB%83%89%EB%8F%99-%EB%9E%8C%EB%B6%80%ED%83%84-%EC%8B%9C%EC%9E%A5%EC%9D%80-2036%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-5.9-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-3%EC%96%B5-8130%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%A9%EB%8B%88%EB%8B%A4) | [@pratik](https://velog.io/@pratik) |
 | 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 | 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
 | 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
+| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
+| 2026.02.13 | [진짜로 코딩의 판도는 바뀌었다. 개발자는 어떻게 해야 할까?](https://velog.io/@teo/ai-agent-prolog) | [@teo](https://velog.io/@teo) |
+| 2026.02.03 | [조선개발실록 - 제8화(1부 최종): 유수불부 (流水不腐)](https://velog.io/@teo/%EC%A1%B0%EC%84%A0%EA%B0%9C%EB%B0%9C%EC%8B%A4%EB%A1%9D-1%EB%B6%80-%EC%A0%9C8%ED%99%94-%EC%9C%A0%EC%88%98%EB%B6%88%EB%B6%80-%E6%B5%81%E6%B0%B4%E4%B8%8D%E8%85%90) | [@teo](https://velog.io/@teo) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
