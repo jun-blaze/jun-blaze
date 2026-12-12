@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
-| 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
-| 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
-| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
-| 2026.02.13 | [진짜로 코딩의 판도는 바뀌었다. 개발자는 어떻게 해야 할까?](https://velog.io/@teo/ai-agent-prolog) | [@teo](https://velog.io/@teo) |
-| 2026.02.03 | [조선개발실록 - 제8화(1부 최종): 유수불부 (流水不腐)](https://velog.io/@teo/%EC%A1%B0%EC%84%A0%EA%B0%9C%EB%B0%9C%EC%8B%A4%EB%A1%9D-1%EB%B6%80-%EC%A0%9C8%ED%99%94-%EC%9C%A0%EC%88%98%EB%B6%88%EB%B6%80-%E6%B5%81%E6%B0%B4%E4%B8%8D%E8%85%90) | [@teo](https://velog.io/@teo) |
+| 2026.12.12 | [Git 명령어 정리](https://velog.io/@sonyoo20/Git-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC) | [@sonyoo20](https://velog.io/@sonyoo20) |
+| 2026.12.12 | [Docker Desktop + WSL 우분투 연동 - 스터디 실습 환경 세팅](https://velog.io/@ojun-log/study-config-settings) | [@ojun-log](https://velog.io/@ojun-log) |
+| 2026.12.12 | [운영자 두 명이 동시에 답변을 저장하면 어떻게 될까? PostgreSQL 행 잠금으로 문의 API 만들기](https://velog.io/@yelin23/%EC%9A%B4%EC%98%81%EC%9E%90-%EB%91%90-%EB%AA%85%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EB%8B%B5%EB%B3%80%EC%9D%84-%EC%A0%80%EC%9E%A5%ED%95%98%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%A0%EA%B9%8C-PostgreSQL-%ED%96%89-%EC%9E%A0%EA%B8%88%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%9D%98-API-%EB%A7%8C%EB%93%A4%EA%B8%B0) | [@yelin23](https://velog.io/@yelin23) |
+| 2026.12.12 | [BIOS 업데이트하다 벽돌된 Lenovo Yoga Slim 7 Pro(요슬프) 살리기 (feat. Astra)](https://velog.io/@ep45/save-my-yoga) | [@ep45](https://velog.io/@ep45) |
+| 2026.12.12 | [1. 자료형](https://velog.io/@imnotpizza/1.-%EC%9E%90%EB%A3%8C%ED%98%95) | [@imnotpizza](https://velog.io/@imnotpizza) |
+| 2026.12.12 | [민감 정보 네트워크 노출](https://velog.io/@agnusdei1207/%EB%AF%BC%EA%B0%90-%EC%A0%95%EB%B3%B4-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%85%B8%EC%B6%9C) | [@agnusdei1207](https://velog.io/@agnusdei1207) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
