@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.12 | [Git 명령어 정리](https://velog.io/@sonyoo20/Git-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC) | [@sonyoo20](https://velog.io/@sonyoo20) |
-| 2026.12.12 | [Docker Desktop + WSL 우분투 연동 - 스터디 실습 환경 세팅](https://velog.io/@ojun-log/study-config-settings) | [@ojun-log](https://velog.io/@ojun-log) |
-| 2026.12.12 | [운영자 두 명이 동시에 답변을 저장하면 어떻게 될까? PostgreSQL 행 잠금으로 문의 API 만들기](https://velog.io/@yelin23/%EC%9A%B4%EC%98%81%EC%9E%90-%EB%91%90-%EB%AA%85%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EB%8B%B5%EB%B3%80%EC%9D%84-%EC%A0%80%EC%9E%A5%ED%95%98%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%A0%EA%B9%8C-PostgreSQL-%ED%96%89-%EC%9E%A0%EA%B8%88%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%9D%98-API-%EB%A7%8C%EB%93%A4%EA%B8%B0) | [@yelin23](https://velog.io/@yelin23) |
-| 2026.12.12 | [BIOS 업데이트하다 벽돌된 Lenovo Yoga Slim 7 Pro(요슬프) 살리기 (feat. Astra)](https://velog.io/@ep45/save-my-yoga) | [@ep45](https://velog.io/@ep45) |
-| 2026.12.12 | [1. 자료형](https://velog.io/@imnotpizza/1.-%EC%9E%90%EB%A3%8C%ED%98%95) | [@imnotpizza](https://velog.io/@imnotpizza) |
-| 2026.12.12 | [민감 정보 네트워크 노출](https://velog.io/@agnusdei1207/%EB%AF%BC%EA%B0%90-%EC%A0%95%EB%B3%B4-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%85%B8%EC%B6%9C) | [@agnusdei1207](https://velog.io/@agnusdei1207) |
+| 2026.12.13 | [웹개발기초 최종발표](https://velog.io/@fakeberry2021/%EC%9B%B9%EA%B0%9C%EB%B0%9C%EA%B8%B0%EC%B4%88-%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C) | [@fakeberry2021](https://velog.io/@fakeberry2021) |
+| 2026.12.13 | [AI agent 에게 사내 DB 를 읽히기 — 권한은 DB 에 맡긴 작은 MCP 서버 설계](https://velog.io/@youngkiu/AI-agent-%EC%97%90%EA%B2%8C-%EC%82%AC%EB%82%B4-DB-%EB%A5%BC-%EC%9D%BD%ED%9E%88%EA%B8%B0-%EA%B6%8C%ED%95%9C%EC%9D%80-DB-%EC%97%90-%EB%A7%A1%EA%B8%B4-%EC%9E%91%EC%9D%80-MCP-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84) | [@youngkiu](https://velog.io/@youngkiu) |
+| 2026.12.13 | [LLM으로 만드는 쿠웨이트 한인 정보방 ① 기획 — 바이브코딩으로 서비스를 설계하면서 깨달은 것들](https://velog.io/@kosang234/LLM%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8-%ED%95%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4%EB%B0%A9-%EA%B8%B0%ED%9A%8D-%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC-%EC%84%A4%EA%B3%84%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B9%A8%EB%8B%AC%EC%9D%80-%EA%B2%83%EB%93%A4) | [@kosang234](https://velog.io/@kosang234) |
+| 2026.12.13 | [넥스트는 데이터를 어디까지 기억하는지 알아보자](https://velog.io/@minsik1014/%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80-%EA%B8%B0%EC%96%B5%ED%95%98%EB%8A%94%EC%A7%80-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90) | [@minsik1014](https://velog.io/@minsik1014) |
+| 2026.12.13 | [Lecture 10. The Four Fundamental Subspaces](https://velog.io/@hojin0155/Lecture-10.-The-Four-Fundamental-Subspaces) | [@hojin0155](https://velog.io/@hojin0155) |
+| 2026.12.13 | [SQLP 자격검정 핵심노트 1_Chapter 03 인덱스 튜닝_오답노트](https://velog.io/@qkdnf325/SQLP-%EC%9E%90%EA%B2%A9%EA%B2%80%EC%A0%95-%ED%95%B5%EC%8B%AC%EB%85%B8%ED%8A%B8-1Chapter-03-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%ED%8A%9C%EB%8B%9D%EC%98%A4%EB%8B%B5%EB%85%B8%ED%8A%B8) | [@qkdnf325](https://velog.io/@qkdnf325) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
