@@ -81,13 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.14 | [[2026 ABC 프로젝트 멘토링 16기] 프로젝트 3주차](https://velog.io/@dovi/2026-ABC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%A9%98%ED%86%A0%EB%A7%81-16%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8) | [@dovi](https://velog.io/@dovi) |
-| 2026.12.14 | [2651014](https://velog.io/@sihyun1553/2651014) | [@sihyun1553](https://velog.io/@sihyun1553) |
-| 2026.12.14 | [Site Reliability Engineering (SRE) — 서
-비스 신뢰성 엔지니어링](https://velog.io/@nowd940/Site-Reliability-Engineering-SRE-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EB%A2%B0%EC%84%B1-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81) | [@nowd940](https://velog.io/@nowd940) |
-| 2026.12.14 | [자취 첫 살림, 에어프라이어와 전기포트는 같이 사야 밥값이 줄어듭니다](https://velog.io/@bogadfactory/%EC%9E%90%EC%B7%A8-%EC%B2%AB-%EC%82%B4%EB%A6%BC-%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%EC%99%80-%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%8A%B8%EB%8A%94-%EA%B0%99%EC%9D%B4-%EC%82%AC%EC%95%BC-%EB%B0%A5%EA%B0%92%EC%9D%B4-%EC%A4%84%EC%96%B4%EB%93%AD%EB%8B%88%EB%8B%A4) | [@bogadfactory](https://velog.io/@bogadfactory) |
-| 2026.12.14 | [자작 문제 📔 일기 앱 일간 활성 사용자 SQL](https://velog.io/@tesabel/%EC%9E%90%EC%9E%91-%EB%AC%B8%EC%A0%9C-%EC%9D%BC%EA%B8%B0-%EC%95%B1-%EC%9D%BC%EA%B0%84-%ED%99%9C%EC%84%B1-%EC%82%AC%EC%9A%A9%EC%9E%90-SQL) | [@tesabel](https://velog.io/@tesabel) |
-| 2026.12.14 | [제품을 만들기 전에, 불편함부터 들어보기로 했다 (VECTIN 글로벌 설문)](https://velog.io/@lmwmason/%EC%A0%9C%ED%92%88%EC%9D%84-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B6%88%ED%8E%B8%ED%95%A8%EB%B6%80%ED%84%B0-%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0%EB%A1%9C-%ED%96%88%EB%8B%A4-VECTIN-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%84%A4%EB%AC%B8) | [@lmwmason](https://velog.io/@lmwmason) |
+| 2026.12.15 | [4시간 근로시간 휴게 면제 적용 고도화(HR) - 12,13,14 주차](https://velog.io/@src-d/4%EC%8B%9C%EA%B0%84-%EA%B7%BC%EB%A1%9C%EC%8B%9C%EA%B0%84-%ED%9C%B4%EA%B2%8C-%EB%A9%B4%EC%A0%9C-%EC%A0%81%EC%9A%A9-%EA%B3%A0%EB%8F%84%ED%99%94HR-121314-%EC%A3%BC%EC%B0%A8) | [@src-d](https://velog.io/@src-d) |
+| 2026.12.15 | [은퇴 계산기에서 "평균"을 버리고 월 단위로 바꾼 이유 — 55세·65세 공백기 계산하기](https://velog.io/@fire-etf-lab/%EC%9D%80%ED%87%B4-%EA%B3%84%EC%82%B0%EA%B8%B0%EC%97%90%EC%84%9C-%ED%8F%89%EA%B7%A0%EC%9D%84-%EB%B2%84%EB%A6%AC%EA%B3%A0-%EC%9B%94-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EB%B0%94%EA%BE%BC-%EC%9D%B4%EC%9C%A0-55%EC%84%B865%EC%84%B8-%EA%B3%B5%EB%B0%B1%EA%B8%B0-%EA%B3%84%EC%82%B0%ED%95%98%EA%B8%B0) | [@fire-etf-lab](https://velog.io/@fire-etf-lab) |
+| 2026.12.15 | [[AIFFEL Learning-log] 논문 Day 0 - LLM에게 기억을 붙이니 파티가 열렸다](https://velog.io/@soloprnr/aiffel-llm-paper-day0) | [@soloprnr](https://velog.io/@soloprnr) |
+| 2026.12.15 | [[머신러닝] 선형회귀·KNN·데이터 분할·표준화 — 거리와 누수](https://velog.io/@tchoco313/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80-knn-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%ED%95%A0-%ED%91%9C%EC%A4%80%ED%99%94-%EA%B1%B0%EB%A6%AC%EC%99%80-%EB%88%84%EC%88%98) | [@tchoco313](https://velog.io/@tchoco313) |
+| 2026.12.15 | [[백엔드] UTF-8을 지정했는데 왜 조각마다 읽은 한글이 깨질까?](https://velog.io/@mynolee/java-utf8-chunks-inputstreamreader) | [@mynolee](https://velog.io/@mynolee) |
+| 2026.12.15 | [연말연시 택배 쉬는 날 전에 온라인 주문 손님에게 배송 일정을 알리는 5가지](https://velog.io/@storymap/%EC%97%B0%EB%A7%90%EC%97%B0%EC%8B%9C-%ED%83%9D%EB%B0%B0-%EC%89%AC%EB%8A%94-%EB%82%A0-%EC%A0%84%EC%97%90-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%A3%BC%EB%AC%B8-%EC%86%90%EB%8B%98%EC%97%90%EA%B2%8C-%EB%B0%B0%EC%86%A1-%EC%9D%BC%EC%A0%95%EC%9D%84-%EC%95%8C%EB%A6%AC%EB%8A%94-5%EA%B0%80%EC%A7%80) | [@storymap](https://velog.io/@storymap) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
