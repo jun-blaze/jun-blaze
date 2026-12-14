@@ -81,12 +81,13 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.13 | [웹개발기초 최종발표](https://velog.io/@fakeberry2021/%EC%9B%B9%EA%B0%9C%EB%B0%9C%EA%B8%B0%EC%B4%88-%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C) | [@fakeberry2021](https://velog.io/@fakeberry2021) |
-| 2026.12.13 | [AI agent 에게 사내 DB 를 읽히기 — 권한은 DB 에 맡긴 작은 MCP 서버 설계](https://velog.io/@youngkiu/AI-agent-%EC%97%90%EA%B2%8C-%EC%82%AC%EB%82%B4-DB-%EB%A5%BC-%EC%9D%BD%ED%9E%88%EA%B8%B0-%EA%B6%8C%ED%95%9C%EC%9D%80-DB-%EC%97%90-%EB%A7%A1%EA%B8%B4-%EC%9E%91%EC%9D%80-MCP-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84) | [@youngkiu](https://velog.io/@youngkiu) |
-| 2026.12.13 | [LLM으로 만드는 쿠웨이트 한인 정보방 ① 기획 — 바이브코딩으로 서비스를 설계하면서 깨달은 것들](https://velog.io/@kosang234/LLM%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8-%ED%95%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4%EB%B0%A9-%EA%B8%B0%ED%9A%8D-%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC-%EC%84%A4%EA%B3%84%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B9%A8%EB%8B%AC%EC%9D%80-%EA%B2%83%EB%93%A4) | [@kosang234](https://velog.io/@kosang234) |
-| 2026.12.13 | [넥스트는 데이터를 어디까지 기억하는지 알아보자](https://velog.io/@minsik1014/%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80-%EA%B8%B0%EC%96%B5%ED%95%98%EB%8A%94%EC%A7%80-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90) | [@minsik1014](https://velog.io/@minsik1014) |
-| 2026.12.13 | [Lecture 10. The Four Fundamental Subspaces](https://velog.io/@hojin0155/Lecture-10.-The-Four-Fundamental-Subspaces) | [@hojin0155](https://velog.io/@hojin0155) |
-| 2026.12.13 | [SQLP 자격검정 핵심노트 1_Chapter 03 인덱스 튜닝_오답노트](https://velog.io/@qkdnf325/SQLP-%EC%9E%90%EA%B2%A9%EA%B2%80%EC%A0%95-%ED%95%B5%EC%8B%AC%EB%85%B8%ED%8A%B8-1Chapter-03-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%ED%8A%9C%EB%8B%9D%EC%98%A4%EB%8B%B5%EB%85%B8%ED%8A%B8) | [@qkdnf325](https://velog.io/@qkdnf325) |
+| 2026.12.14 | [[2026 ABC 프로젝트 멘토링 16기] 프로젝트 3주차](https://velog.io/@dovi/2026-ABC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%A9%98%ED%86%A0%EB%A7%81-16%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8) | [@dovi](https://velog.io/@dovi) |
+| 2026.12.14 | [2651014](https://velog.io/@sihyun1553/2651014) | [@sihyun1553](https://velog.io/@sihyun1553) |
+| 2026.12.14 | [Site Reliability Engineering (SRE) — 서
+비스 신뢰성 엔지니어링](https://velog.io/@nowd940/Site-Reliability-Engineering-SRE-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EB%A2%B0%EC%84%B1-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81) | [@nowd940](https://velog.io/@nowd940) |
+| 2026.12.14 | [자취 첫 살림, 에어프라이어와 전기포트는 같이 사야 밥값이 줄어듭니다](https://velog.io/@bogadfactory/%EC%9E%90%EC%B7%A8-%EC%B2%AB-%EC%82%B4%EB%A6%BC-%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%EC%99%80-%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%8A%B8%EB%8A%94-%EA%B0%99%EC%9D%B4-%EC%82%AC%EC%95%BC-%EB%B0%A5%EA%B0%92%EC%9D%B4-%EC%A4%84%EC%96%B4%EB%93%AD%EB%8B%88%EB%8B%A4) | [@bogadfactory](https://velog.io/@bogadfactory) |
+| 2026.12.14 | [자작 문제 📔 일기 앱 일간 활성 사용자 SQL](https://velog.io/@tesabel/%EC%9E%90%EC%9E%91-%EB%AC%B8%EC%A0%9C-%EC%9D%BC%EA%B8%B0-%EC%95%B1-%EC%9D%BC%EA%B0%84-%ED%99%9C%EC%84%B1-%EC%82%AC%EC%9A%A9%EC%9E%90-SQL) | [@tesabel](https://velog.io/@tesabel) |
+| 2026.12.14 | [제품을 만들기 전에, 불편함부터 들어보기로 했다 (VECTIN 글로벌 설문)](https://velog.io/@lmwmason/%EC%A0%9C%ED%92%88%EC%9D%84-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B6%88%ED%8E%B8%ED%95%A8%EB%B6%80%ED%84%B0-%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0%EB%A1%9C-%ED%96%88%EB%8B%A4-VECTIN-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%84%A4%EB%AC%B8) | [@lmwmason](https://velog.io/@lmwmason) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
