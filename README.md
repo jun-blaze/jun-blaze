@@ -81,9 +81,10 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.16 | [쿠팡 파트너스 숏츠 만드는 법, 주기보다 소재 재고를 먼저 짜는 이유](https://velog.io/@ideafactory/%EC%BF%A0%ED%8C%A1-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4-%EC%88%8F%EC%B8%A0-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95-%EC%A3%BC%EA%B8%B0%EB%B3%B4%EB%8B%A4-%EC%86%8C%EC%9E%AC-%EC%9E%AC%EA%B3%A0%EB%A5%BC-%EB%A8%BC%EC%A0%80-%EC%A7%9C%EB%8A%94-%EC%9D%B4%EC%9C%A0) | [@ideafactory](https://velog.io/@ideafactory) |
-| 2026.12.16 | [[18. 키보드 캐시 취약점]](https://velog.io/@jsa4021/18.-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%BA%90%EC%8B%9C-%EC%B7%A8%EC%95%BD%EC%A0%90) | [@jsa4021](https://velog.io/@jsa4021) |
-| 2026.12.16 | [네이버 블로그 자동 포스팅 프로그램, 첫 세팅 다섯 단계와 계정 전환 규칙](https://velog.io/@ideafactory/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%9E%90%EB%8F%99-%ED%8F%AC%EC%8A%A4%ED%8C%85-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%B2%AB-%EC%84%B8%ED%8C%85-%EB%8B%A4%EC%84%AF-%EB%8B%A8%EA%B3%84%EC%99%80-%EA%B3%84%EC%A0%95-%EC%A0%84%ED%99%98-%EA%B7%9C%EC%B9%99) | [@ideafactory](https://velog.io/@ideafactory) |
+| 2026.12.16 | [기대를 다루는 4가지 BX 전략 살펴보기](https://velog.io/@delila1120/%EA%B8%B0%EB%8C%80%EB%A5%BC-%EB%8B%A4%EB%A3%A8%EB%8A%94-3%EA%B0%80%EC%A7%80-BX-%EC%A0%84%EB%9E%B5-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0) | [@delila1120](https://velog.io/@delila1120) |
+| 2026.12.16 | [UMU-Bench: Closing the Modality Gap in Multimodal
+Unlearning Evaluation 논문 리뷰](https://velog.io/@kjh0902/UMU-Bench-Closing-the-Modality-Gap-in-MultimodalUnlearning-Evaluation-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0) | [@kjh0902](https://velog.io/@kjh0902) |
+| 2026.12.16 | [Tesseract OCR로 이미지 속 한글과 영어 읽어 보기](https://velog.io/@wlsdn020416/Tesseract-OCR%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%86%8D-%ED%95%9C%EA%B8%80%EA%B3%BC-%EC%98%81%EC%96%B4-%EC%9D%BD%EC%96%B4-%EB%B3%B4%EA%B8%B0) | [@wlsdn020416](https://velog.io/@wlsdn020416) |
 | 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 | 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
 | 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
