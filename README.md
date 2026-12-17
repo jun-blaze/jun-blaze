@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.17 | [에이전트에게 큰 작업을 맡길 때 끝까지 가는 조건](https://velog.io/@digitalvelog/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C-%ED%81%B0-%EC%9E%91%EC%97%85%EC%9D%84-%EB%A7%A1%EA%B8%B8-%EB%95%8C-%EB%81%9D%EA%B9%8C%EC%A7%80-%EA%B0%80%EB%8A%94-%EC%A1%B0%EA%B1%B4) | [@digitalvelog](https://velog.io/@digitalvelog) |
-| 2026.12.17 | [크리스마스 화보부터 냉철한 쇼핑 에이전트와 32가지 ChatGPT 단축 명령어까지](https://velog.io/@digitalvelog/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%99%94%EB%B3%B4%EB%B6%80%ED%84%B0-%EB%83%89%EC%B2%A0%ED%95%9C-%EC%87%BC%ED%95%91-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%99%80-32%EA%B0%80%EC%A7%80-ChatGPT-%EB%8B%A8%EC%B6%95-%EB%AA%85%EB%A0%B9%EC%96%B4%EA%B9%8C%EC%A7%80) | [@digitalvelog](https://velog.io/@digitalvelog) |
-| 2026.12.17 | [브라우저에서 서버 없이 A4/Letter PDF 인보이스를 생성할 때 부딪힌 5가지 구현 이슈](https://velog.io/@alexwells/browser-client-side-pdf-invoice-generation) | [@alexwells](https://velog.io/@alexwells) |
-| 2026.12.17 | [AI Studio로 만든 앱을 배포하고 이어 쓰기까지의 실제 작업](https://velog.io/@digitalvelog/AI-Studio%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%95%B1%EC%9D%84-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B3%A0-%EC%9D%B4%EC%96%B4-%EC%93%B0%EA%B8%B0%EA%B9%8C%EC%A7%80%EC%9D%98-%EC%8B%A4%EC%A0%9C-%EC%9E%91%EC%97%85) | [@digitalvelog](https://velog.io/@digitalvelog) |
-| 2026.12.17 | [NotebookLM Comics 동일 캐릭터 시리즈 제작부터 50만 단어 제한 대처, 마인드맵 내보내기까지](https://velog.io/@digitalvelog/NotebookLM-Comics-%EB%8F%99%EC%9D%BC-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EC%A0%9C%EC%9E%91%EB%B6%80%ED%84%B0-50%EB%A7%8C-%EB%8B%A8%EC%96%B4-%EC%A0%9C%ED%95%9C-%EB%8C%80%EC%B2%98-%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0%EA%B9%8C%EC%A7%80) | [@digitalvelog](https://velog.io/@digitalvelog) |
-| 2026.12.17 | [조언의 전제 점검부터 맞춤 학습, 잘 나온 답변 복제까지 AI 활용 팁 3가지](https://velog.io/@digitalvelog/%EC%A1%B0%EC%96%B8%EC%9D%98-%EC%A0%84%EC%A0%9C-%EC%A0%90%EA%B2%80%EB%B6%80%ED%84%B0-%EB%A7%9E%EC%B6%A4-%ED%95%99%EC%8A%B5-%EC%9E%98-%EB%82%98%EC%98%A8-%EB%8B%B5%EB%B3%80-%EB%B3%B5%EC%A0%9C%EA%B9%8C%EC%A7%80-AI-%ED%99%9C%EC%9A%A9-%ED%8C%81-3%EA%B0%80%EC%A7%80) | [@digitalvelog](https://velog.io/@digitalvelog) |
+| 2026.12.17 | [<개인 프로젝트> 개발 일지](https://velog.io/@gnldlwd/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80) | [@gnldlwd](https://velog.io/@gnldlwd) |
+| 2026.12.17 | [symmetricDifference가 비어 있는데 작업대별 스캔 횟수는 왜 다를까?](https://velog.io/@szaxstom/symmetric-difference-scan-counts) | [@szaxstom](https://velog.io/@szaxstom) |
+| 2026.12.17 | [Service, Action, Parameter 구현하기](https://velog.io/@jeajea0127/Service-Action-Parameter-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0) | [@jeajea0127](https://velog.io/@jeajea0127) |
+| 2026.12.17 | [WebSocket 실시간 STT 자막이 중복될 때｜Python으로 partial·final 이벤트 정리하기](https://velog.io/@media-proc-lab/websocket-stt-partial-final-caption-state) | [@media-proc-lab](https://velog.io/@media-proc-lab) |
+| 2026.12.17 | [실시간 음성 텍스트 변환이 무음일 때｜브라우저 탭과 마이크를 따로 검사하기](https://velog.io/@media-proc-lab/live-stt-browser-audio-track-diagnostics) | [@media-proc-lab](https://velog.io/@media-proc-lab) |
+| 2026.12.17 | [[푸드다이어리 개발일지] 즐겨찾기 지도에 드디어 1번 핀이 떴다 · 2026.12.17](https://velog.io/@ryana/%ED%91%B8%EB%93%9C%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EC%A7%80%EB%8F%84%EC%97%90-%EB%93%9C%EB%94%94%EC%96%B4-1%EB%B2%88-%ED%95%80%EC%9D%B4-%EB%96%B4%EB%8B%A4-2026.12.17) | [@ryana](https://velog.io/@ryana) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
