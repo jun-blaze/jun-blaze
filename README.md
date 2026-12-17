@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.17 | [<개인 프로젝트> 개발 일지](https://velog.io/@gnldlwd/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80) | [@gnldlwd](https://velog.io/@gnldlwd) |
-| 2026.12.17 | [symmetricDifference가 비어 있는데 작업대별 스캔 횟수는 왜 다를까?](https://velog.io/@szaxstom/symmetric-difference-scan-counts) | [@szaxstom](https://velog.io/@szaxstom) |
-| 2026.12.17 | [Service, Action, Parameter 구현하기](https://velog.io/@jeajea0127/Service-Action-Parameter-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0) | [@jeajea0127](https://velog.io/@jeajea0127) |
-| 2026.12.17 | [WebSocket 실시간 STT 자막이 중복될 때｜Python으로 partial·final 이벤트 정리하기](https://velog.io/@media-proc-lab/websocket-stt-partial-final-caption-state) | [@media-proc-lab](https://velog.io/@media-proc-lab) |
-| 2026.12.17 | [실시간 음성 텍스트 변환이 무음일 때｜브라우저 탭과 마이크를 따로 검사하기](https://velog.io/@media-proc-lab/live-stt-browser-audio-track-diagnostics) | [@media-proc-lab](https://velog.io/@media-proc-lab) |
-| 2026.12.17 | [[푸드다이어리 개발일지] 즐겨찾기 지도에 드디어 1번 핀이 떴다 · 2026.12.17](https://velog.io/@ryana/%ED%91%B8%EB%93%9C%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EC%A7%80%EB%8F%84%EC%97%90-%EB%93%9C%EB%94%94%EC%96%B4-1%EB%B2%88-%ED%95%80%EC%9D%B4-%EB%96%B4%EB%8B%A4-2026.12.17) | [@ryana](https://velog.io/@ryana) |
+| 2026.12.17 | [[AIFFEL Learning-log] 파이썬 Day 4 - 기억은 LLM이 아니라 내 리스트에 있었다](https://velog.io/@soloprnr/aiffel-llm-python-day4) | [@soloprnr](https://velog.io/@soloprnr) |
+| 2026.12.17 | [BOJ 1406 - 에디터](https://velog.io/@kiswj/BOJ-1406-%EC%97%90%EB%94%94%ED%84%B0) | [@kiswj](https://velog.io/@kiswj) |
+| 2026.12.17 | [[SK 쉴더스 루키즈 지능형 애플리케이션 개발자 양성 과정 6기] 최종 프로젝트 - Day 22](https://velog.io/@sejin_j/SK-%EC%89%B4%EB%8D%94%EC%8A%A4-%EB%A3%A8%ED%82%A4%EC%A6%88-%EC%A7%80%EB%8A%A5%ED%98%95-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%96%91%EC%84%B1-%EA%B3%BC%EC%A0%95-6%EA%B8%B0-%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Day-22) | [@sejin_j](https://velog.io/@sejin_j) |
+| 2026.12.17 | [대수 Algebra](https://velog.io/@agnusdei1207/%EB%8C%80%EC%88%98-Algebra) | [@agnusdei1207](https://velog.io/@agnusdei1207) |
+| 2026.12.17 | [갈루아 체(Galois Field) 유한체 finite field](https://velog.io/@agnusdei1207/%EA%B0%88%EB%A3%A8%EC%95%84-%EC%B2%B4Galois-Field) | [@agnusdei1207](https://velog.io/@agnusdei1207) |
+| 2026.12.17 | [백준 三方比較 (Three-Way Comparison)](https://velog.io/@youngjun_10/%EB%B0%B1%EC%A4%80-%E4%B8%89%E6%96%B9%E6%AF%94%E8%BC%83-Three-Way-Comparison) | [@youngjun_10](https://velog.io/@youngjun_10) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
