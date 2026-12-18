@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.19 | [[Terraform 편입기 10] 운영 중인 EC2와 네트워크 리소스 편입](https://velog.io/@uhjinkim9/Terraform-%ED%8E%B8%EC%9E%85%EA%B8%B0-10-%EC%9A%B4%EC%98%81-%EC%A4%91%EC%9D%B8-EC2%EC%99%80-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A6%AC%EC%86%8C%EC%8A%A4-%ED%8E%B8%EC%9E%85) | [@uhjinkim9](https://velog.io/@uhjinkim9) |
-| 2026.12.19 | [메모장에서 '모두 바꾸기'를 누르면 CPU 안에서는 무슨 일이 일어날까?](https://velog.io/@jeonga_steps/%EB%A9%94%EB%AA%A8%EC%9E%A5%EC%97%90%EC%84%9C-%EB%AA%A8%EB%91%90-%EB%B0%94%EA%BE%B8%EA%B8%B0%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-CPU-%EC%95%88%EC%97%90%EC%84%9C%EB%8A%94-%EB%AC%B4%EC%8A%A8-%EC%9D%BC%EC%9D%B4-%EC%9D%BC%EC%96%B4%EB%82%A0%EA%B9%8C) | [@jeonga_steps](https://velog.io/@jeonga_steps) |
-| 2026.12.19 | [[AI보안 12장] 현대 모델의 입출력 프로세스](https://velog.io/@psyrod1112/AI%EB%B3%B4%EC%95%88-12%EC%9E%A5-%ED%98%84%EB%8C%80-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%9E%85%EC%B6%9C%EB%A0%A5-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4) | [@psyrod1112](https://velog.io/@psyrod1112) |
-| 2026.12.19 | [2026년 4대보험·실수령액·연말정산 자동 계산하는 법 (무료 웹 계산기 + 엑셀 서식)](https://velog.io/@paycalc_kr/2026%EB%85%84-4%EB%8C%80%EB%B3%B4%ED%97%98%EC%8B%A4%EC%88%98%EB%A0%B9%EC%95%A1%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%9E%90%EB%8F%99-%EA%B3%84%EC%82%B0%ED%95%98%EB%8A%94-%EB%B2%95-%EB%AC%B4%EB%A3%8C-%EC%9B%B9-%EA%B3%84%EC%82%B0%EA%B8%B0-%EC%97%91%EC%85%80-%EC%84%9C%EC%8B%9D) | [@paycalc_kr](https://velog.io/@paycalc_kr) |
-| 2026.12.19 | [멋사 인턴하면서 겪은 프론트엔드 기술 4가지](https://velog.io/@why_does_it_work/%EB%A9%8B%EC%82%AC-%EC%9D%B8%ED%84%B4%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B2%AA%EC%9D%80-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-4%EA%B0%80%EC%A7%80) | [@why_does_it_work](https://velog.io/@why_does_it_work) |
-| 2026.12.19 | [Claude Code로 세 앱 스크린샷 다시 만들기](https://velog.io/@yt8735/Claude-Code%EB%A1%9C-%EC%84%B8-%EC%95%B1-%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7-%EB%8B%A4%EC%8B%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0) | [@yt8735](https://velog.io/@yt8735) |
+| 2026.12.19 | [이번 주에 배운 Next.js: App Router부터 서버 액션까지 핵심 정리](https://velog.io/@syo8844/%EC%9D%B4%EB%B2%88-%EC%A3%BC%EC%97%90-%EB%B0%B0%EC%9A%B4-Next.js-App-Router%EB%B6%80%ED%84%B0-%EC%84%9C%EB%B2%84-%EC%95%A1%EC%85%98%EA%B9%8C%EC%A7%80-%ED%95%B5%EC%8B%AC-%EC%A0%95%EB%A6%AC) | [@syo8844](https://velog.io/@syo8844) |
+| 2026.12.19 | [사막에 도착한 첫 한 시간](https://velog.io/@kareem-nasr/%EC%82%AC%EB%A7%89%EC%97%90-%EB%8F%84%EC%B0%A9%ED%95%9C-%EC%B2%AB-%ED%95%9C-%EC%8B%9C%EA%B0%84) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
+| 2026.12.19 | [[Mini Project - MES #02] Spring Scheduler를 활용한 가상 제조 데이터 생성](https://velog.io/@gpekd5/Mini-Project-MES-02-Spring-Scheduler%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%80%EC%83%81-%EC%A0%9C%EC%A1%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1) | [@gpekd5](https://velog.io/@gpekd5) |
+| 2026.12.19 | [Claude Code로 말씀316 안드로이드 1.0.3 만들기](https://velog.io/@yt8735/Claude-Code%EB%A1%9C-%EB%A7%90%EC%94%80316-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-1.0.3-%EB%A7%8C%EB%93%A4%EA%B8%B0) | [@yt8735](https://velog.io/@yt8735) |
+| 2026.12.19 | [말씀316 안드로이드 1.0.3 업데이트](https://velog.io/@yt8735/%EB%A7%90%EC%94%80316-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-1.0.3-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
+| 2026.12.19 | [돌아오는 길](https://velog.io/@kareem-nasr/%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94-%EA%B8%B8) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
