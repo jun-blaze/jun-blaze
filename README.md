@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.19 | [이번 주에 배운 Next.js: App Router부터 서버 액션까지 핵심 정리](https://velog.io/@syo8844/%EC%9D%B4%EB%B2%88-%EC%A3%BC%EC%97%90-%EB%B0%B0%EC%9A%B4-Next.js-App-Router%EB%B6%80%ED%84%B0-%EC%84%9C%EB%B2%84-%EC%95%A1%EC%85%98%EA%B9%8C%EC%A7%80-%ED%95%B5%EC%8B%AC-%EC%A0%95%EB%A6%AC) | [@syo8844](https://velog.io/@syo8844) |
-| 2026.12.19 | [사막에 도착한 첫 한 시간](https://velog.io/@kareem-nasr/%EC%82%AC%EB%A7%89%EC%97%90-%EB%8F%84%EC%B0%A9%ED%95%9C-%EC%B2%AB-%ED%95%9C-%EC%8B%9C%EA%B0%84) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
-| 2026.12.19 | [[Mini Project - MES #02] Spring Scheduler를 활용한 가상 제조 데이터 생성](https://velog.io/@gpekd5/Mini-Project-MES-02-Spring-Scheduler%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%80%EC%83%81-%EC%A0%9C%EC%A1%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1) | [@gpekd5](https://velog.io/@gpekd5) |
-| 2026.12.19 | [Claude Code로 말씀316 안드로이드 1.0.3 만들기](https://velog.io/@yt8735/Claude-Code%EB%A1%9C-%EB%A7%90%EC%94%80316-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-1.0.3-%EB%A7%8C%EB%93%A4%EA%B8%B0) | [@yt8735](https://velog.io/@yt8735) |
-| 2026.12.19 | [말씀316 안드로이드 1.0.3 업데이트](https://velog.io/@yt8735/%EB%A7%90%EC%94%80316-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-1.0.3-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) | [@yt8735](https://velog.io/@yt8735) |
-| 2026.12.19 | [돌아오는 길](https://velog.io/@kareem-nasr/%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94-%EA%B8%B8) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
+| 2026.12.19 | [브라우저에서 URL을 입력하면 일어나는 과정을 설명해주세요.](https://velog.io/@roqkfwk_0000/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C-URL%EC%9D%84-%EC%9E%85%EB%A0%A5%ED%95%98%EB%A9%B4-%EC%9D%BC%EC%96%B4%EB%82%98%EB%8A%94-%EA%B3%BC%EC%A0%95%EC%9D%84-%EC%84%A4%EB%AA%85%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94) | [@roqkfwk_0000](https://velog.io/@roqkfwk_0000) |
+| 2026.12.19 | [품질 버튼 3개·아이폰 위치정보 지우기·eBay 1600px — SnapShrink 무료 이미지 도구 업데이트 4탄 (Compressor.io·Photopea 대안)](https://velog.io/@snapshrinktools/snapshrink-kr-quality-chips-iphone-exif-ebay-alternatives-4) | [@snapshrinktools](https://velog.io/@snapshrinktools) |
+| 2026.12.19 | [물이 새는 배관, 방수 테이프로 덮기 전에 물부터 잠가야 합니다, 맥티온 방수 테이프 투명 7,900원](https://velog.io/@bogadfactory/%EB%AC%BC%EC%9D%B4-%EC%83%88%EB%8A%94-%EB%B0%B0%EA%B4%80-%EB%B0%A9%EC%88%98-%ED%85%8C%EC%9D%B4%ED%94%84%EB%A1%9C-%EB%8D%AE%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%AC%BC%EB%B6%80%ED%84%B0-%EC%9E%A0%EA%B0%80%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4-%EB%A7%A5%ED%8B%B0%EC%98%A8-%EB%B0%A9%EC%88%98-%ED%85%8C%EC%9D%B4%ED%94%84-%ED%88%AC%EB%AA%85-7900%EC%9B%90-hzpik18i) | [@bogadfactory](https://velog.io/@bogadfactory) |
+| 2026.12.19 | [시놀로지 워드프레스 HTTPS 인증서가 조용히 만료되는 이유: 80번 포트부터 보는 순서](https://velog.io/@koritips/%EC%8B%9C%EB%86%80%EB%A1%9C%EC%A7%80-%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4-HTTPS-%EC%9D%B8%EC%A6%9D%EC%84%9C%EA%B0%80-%EC%A1%B0%EC%9A%A9%ED%9E%88-%EB%A7%8C%EB%A3%8C%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-80%EB%B2%88-%ED%8F%AC%ED%8A%B8%EB%B6%80%ED%84%B0-%EB%B3%B4%EB%8A%94-%EC%88%9C%EC%84%9C) | [@koritips](https://velog.io/@koritips) |
+| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
+| 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
