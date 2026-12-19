@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.20 | [미니 PC를 산 김에, 외부에서도 PC를 켤 수 있게 만들었다 (2)](https://velog.io/@paulson01/%EB%AF%B8%EB%8B%88-PC%EB%A5%BC-%EC%82%B0-%EA%B9%80%EC%97%90-%EC%99%B8%EB%B6%80%EC%97%90%EC%84%9C%EB%8F%84-PC%EB%A5%BC-%EC%BC%A4-%EC%88%98-%EC%9E%88%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%97%88%EB%8B%A4-2) | [@paulson01](https://velog.io/@paulson01) |
-| 2026.12.20 | [프로그래머스 - 최댓값 만들기(2) (Java)](https://velog.io/@yunalstjs/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%EC%B5%9C%EB%8C%93%EA%B0%92-%EB%A7%8C%EB%93%A4%EA%B8%B02-Java) | [@yunalstjs](https://velog.io/@yunalstjs) |
-| 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
-| 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
-| 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
-| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
+| 2026.12.20 | [사막에서 지형을 읽는 법](https://velog.io/@kareem-nasr/%EC%82%AC%EB%A7%89%EC%97%90%EC%84%9C-%EC%A7%80%ED%98%95%EC%9D%84-%EC%9D%BD%EB%8A%94-%EB%B2%95-ea4sjkgi) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
+| 2026.12.20 | [브랜드 페이지에 '사람'을 한 줄 넣는 법 — 만든 사람, 일하는 방식, 함께 일할 사람](https://velog.io/@bigonedesign/brand-page-people-line) | [@bigonedesign](https://velog.io/@bigonedesign) |
+| 2026.12.20 | [새 페이지를 세상에 내놓기 전날 — 오픈 전에 확인하는 아홉 가지](https://velog.io/@bigonedesign/before-launch-nine-checks) | [@bigonedesign](https://velog.io/@bigonedesign) |
+| 2026.12.20 | [손님이 전화하기 전에 답을 찾게 — FAQ 페이지에 먼저 넣는 다섯 질문](https://velog.io/@bigonedesign/faq-page-five-questions) | [@bigonedesign](https://velog.io/@bigonedesign) |
+| 2026.12.20 | [API 없는 웹앱을 에이전트 도구로 바꾸고, 결과는 화이트보드에서 검토하기](https://velog.io/@digitalvelog/API-%EC%97%86%EB%8A%94-%EC%9B%B9%EC%95%B1%EC%9D%84-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%8F%84%EA%B5%AC%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B3%A0-%EA%B2%B0%EA%B3%BC%EB%8A%94-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%B3%B4%EB%93%9C%EC%97%90%EC%84%9C-%EA%B2%80%ED%86%A0%ED%95%98%EA%B8%B0) | [@digitalvelog](https://velog.io/@digitalvelog) |
+| 2026.12.20 | [[1분 브리핑] AI 자기 개선의 맹점과 클라우드·메신저 에이전트 구축](https://velog.io/@sdm77/1%EB%B6%84-%EB%B8%8C%EB%A6%AC%ED%95%91-2026-12-20) | [@sdm77](https://velog.io/@sdm77) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
