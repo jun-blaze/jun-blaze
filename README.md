@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.19 | [SPA와 React의 기본 개념 (Component, Element, Props, Rendering)](https://velog.io/@hkim115/SPA%EC%99%80-React%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90-Component-Element-Props-Rendering) | [@hkim115](https://velog.io/@hkim115) |
-| 2026.12.19 | [[Unity Netcode] 네트워크 소유권과 서버 구조](https://velog.io/@woghks62/Unity-Netcode-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%86%8C%EC%9C%A0%EA%B6%8C%EA%B3%BC-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%A1%B0) | [@woghks62](https://velog.io/@woghks62) |
-| 2026.12.19 | [AI로 회사 문서 반나절에 끝내는 순서 — 주간보고·사업계획서·발표자료](https://velog.io/@pageforge/AI%EB%A1%9C-%ED%9A%8C%EC%82%AC-%EB%AC%B8%EC%84%9C-%EB%B0%98%EB%82%98%EC%A0%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-%EC%88%9C%EC%84%9C-%EC%A3%BC%EA%B0%84%EB%B3%B4%EA%B3%A0%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C) | [@pageforge](https://velog.io/@pageforge) |
-| 2026.12.19 | [Hyperliquid API TypeScript SDK: Node.js에서 WebSocket 호가창(l2Book), 체결 스트림과 테스트넷 주문 구현](https://velog.io/@siebly/Hyperliquid-API-TypeScript-SDK-Node.js%EC%97%90%EC%84%9C-WebSocket-%ED%98%B8%EA%B0%80%EC%B0%BDl2Book-%EC%B2%B4%EA%B2%B0-%EC%8A%A4%ED%8A%B8%EB%A6%BC%EA%B3%BC-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%84%B7-%EC%A3%BC%EB%AC%B8-%EA%B5%AC%ED%98%84) | [@siebly](https://velog.io/@siebly) |
+| 2026.12.20 | [미니 PC를 산 김에, 외부에서도 PC를 켤 수 있게 만들었다 (2)](https://velog.io/@paulson01/%EB%AF%B8%EB%8B%88-PC%EB%A5%BC-%EC%82%B0-%EA%B9%80%EC%97%90-%EC%99%B8%EB%B6%80%EC%97%90%EC%84%9C%EB%8F%84-PC%EB%A5%BC-%EC%BC%A4-%EC%88%98-%EC%9E%88%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%97%88%EB%8B%A4-2) | [@paulson01](https://velog.io/@paulson01) |
+| 2026.12.20 | [프로그래머스 - 최댓값 만들기(2) (Java)](https://velog.io/@yunalstjs/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-%EC%B5%9C%EB%8C%93%EA%B0%92-%EB%A7%8C%EB%93%A4%EA%B8%B02-Java) | [@yunalstjs](https://velog.io/@yunalstjs) |
 | 2026.10.15 | [AI Native FE 개발로의 전환, 150일간의 여정](https://velog.io/@teo/ai-native-fe) | [@teo](https://velog.io/@teo) |
 | 2026.06.23 | [더이상 사람이 코딩하지 않는 시대, 개발자는 무엇을 해야 할까?](https://velog.io/@teo/ai-era-developer-role) | [@teo](https://velog.io/@teo) |
+| 2026.03.10 | [우리, 프로그래머들 — .md로 코딩하는 시대](https://velog.io/@teo/we-programmer) | [@teo](https://velog.io/@teo) |
+| 2026.03.07 | [대학생에게 Git branch와 merge를 설명해본다면? (Git 2편)](https://velog.io/@eddy_song/git-3levels-5) | [@eddy_song](https://velog.io/@eddy_song) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
