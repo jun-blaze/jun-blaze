@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.20 | [사막에서 지형을 읽는 법](https://velog.io/@kareem-nasr/%EC%82%AC%EB%A7%89%EC%97%90%EC%84%9C-%EC%A7%80%ED%98%95%EC%9D%84-%EC%9D%BD%EB%8A%94-%EB%B2%95-ea4sjkgi) | [@kareem-nasr](https://velog.io/@kareem-nasr) |
-| 2026.12.20 | [브랜드 페이지에 '사람'을 한 줄 넣는 법 — 만든 사람, 일하는 방식, 함께 일할 사람](https://velog.io/@bigonedesign/brand-page-people-line) | [@bigonedesign](https://velog.io/@bigonedesign) |
-| 2026.12.20 | [새 페이지를 세상에 내놓기 전날 — 오픈 전에 확인하는 아홉 가지](https://velog.io/@bigonedesign/before-launch-nine-checks) | [@bigonedesign](https://velog.io/@bigonedesign) |
-| 2026.12.20 | [손님이 전화하기 전에 답을 찾게 — FAQ 페이지에 먼저 넣는 다섯 질문](https://velog.io/@bigonedesign/faq-page-five-questions) | [@bigonedesign](https://velog.io/@bigonedesign) |
-| 2026.12.20 | [API 없는 웹앱을 에이전트 도구로 바꾸고, 결과는 화이트보드에서 검토하기](https://velog.io/@digitalvelog/API-%EC%97%86%EB%8A%94-%EC%9B%B9%EC%95%B1%EC%9D%84-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%8F%84%EA%B5%AC%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B3%A0-%EA%B2%B0%EA%B3%BC%EB%8A%94-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%B3%B4%EB%93%9C%EC%97%90%EC%84%9C-%EA%B2%80%ED%86%A0%ED%95%98%EA%B8%B0) | [@digitalvelog](https://velog.io/@digitalvelog) |
-| 2026.12.20 | [[1분 브리핑] AI 자기 개선의 맹점과 클라우드·메신저 에이전트 구축](https://velog.io/@sdm77/1%EB%B6%84-%EB%B8%8C%EB%A6%AC%ED%95%91-2026-12-20) | [@sdm77](https://velog.io/@sdm77) |
+| 2026.12.20 | [유튜브 제목·태그·체류시간·업로드 골든타임 SEO 실전 가이드 — SNSDAM(SNS담(sns담)) 무료 도구 활용법](https://velog.io/@sinjomarketing/snsdam-youtube-seo-posting-time) | [@sinjomarketing](https://velog.io/@sinjomarketing) |
+| 2026.12.20 | [Gumroad 수수료 10%+$0.50이 전부가 아니다 — 한국 셀러 실수령·정산 계산 정리](https://velog.io/@jinrov72/Gumroad-%EC%88%98%EC%88%98%EB%A3%8C-100.50%EC%9D%B4-%EC%A0%84%EB%B6%80%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4-%ED%95%9C%EA%B5%AD-%EC%85%80%EB%9F%AC-%EC%8B%A4%EC%88%98%EB%A0%B9%EC%A0%95%EC%82%B0-%EA%B3%84%EC%82%B0-%EC%A0%95%EB%A6%AC) | [@jinrov72](https://velog.io/@jinrov72) |
+| 2026.12.20 | [[Vercel] 공공 API 호출 주체와 연동 구조, 서버 크론에서만 호출하기](https://velog.io/@pjhyng0125/Vercel-%EA%B3%B5%EA%B3%B5-API-%ED%98%B8%EC%B6%9C-%EC%A3%BC%EC%B2%B4%EC%99%80-%EC%97%B0%EB%8F%99-%EA%B5%AC%EC%A1%B0-%EC%84%9C%EB%B2%84-%ED%81%AC%EB%A1%A0%EC%97%90%EC%84%9C%EB%A7%8C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0) | [@pjhyng0125](https://velog.io/@pjhyng0125) |
+| 2026.12.20 | [[Making THE CROWN #11] 사건을 읽는 것과 정책을 확정하는 것은 다르다](https://velog.io/@ms_moon/Making-THE-CROWN-11-%EC%82%AC%EA%B1%B4%EC%9D%84-%EC%9D%BD%EB%8A%94-%EA%B2%83%EA%B3%BC-%EC%A0%95%EC%B1%85%EC%9D%84-%ED%99%95%EC%A0%95%ED%95%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EB%8B%A4%EB%A5%B4%EB%8B%A4) | [@ms_moon](https://velog.io/@ms_moon) |
+| 2026.12.20 | [테스터가 막히는 화면 6가지](https://velog.io/@act605/%ED%85%8C%EC%8A%A4%ED%84%B0%EA%B0%80-%EB%A7%89%ED%9E%88%EB%8A%94-%ED%99%94%EB%A9%B4-6%EA%B0%80%EC%A7%80) | [@act605](https://velog.io/@act605) |
+| 2026.12.20 | [URL 단축 (Shorten URL) 구현 방법](https://velog.io/@quill_kim/URL-%EB%8B%A8%EC%B6%95-Shorten-URL-%EA%B5%AC%ED%98%84-%EB%B0%A9%EB%B2%95) | [@quill_kim](https://velog.io/@quill_kim) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
