@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.20 | [DNS가 도메인의 IP를 찾는 방법](https://velog.io/@nyeongwoong/DNS%EA%B0%80-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%98-IP%EB%A5%BC-%EC%B0%BE%EB%8A%94-%EB%B0%A9%EB%B2%95) | [@nyeongwoong](https://velog.io/@nyeongwoong) |
-| 2026.12.20 | [수수료는 누가 내야 하는가](https://velog.io/@sooondae17/%EC%88%98%EC%88%98%EB%A3%8C%EB%8A%94-%EB%88%84%EA%B0%80-%EB%82%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80) | [@sooondae17](https://velog.io/@sooondae17) |
-| 2026.12.20 | [JS 3일차](https://velog.io/@ksm524923/JS-3%EC%9D%BC%EC%B0%A8) | [@ksm524923](https://velog.io/@ksm524923) |
-| 2026.12.20 | [침해사고 대응과 디지털 포렌식 (2)](https://velog.io/@joon_ai/%EC%B9%A8%ED%95%B4%EC%82%AC%EA%B3%A0-%EB%8C%80%EC%9D%91%EA%B3%BC-%EB%94%94%EC%A7%80%ED%84%B8-%ED%8F%AC%EB%A0%8C%EC%8B%9D-2) | [@joon_ai](https://velog.io/@joon_ai) |
-| 2026.12.20 | [AI 영상 모델이 바뀔 때마다 파이프라인을 다시 짜지 않으려고 만든 API](https://velog.io/@mikaozhao/AI-%EC%98%81%EC%83%81-%EB%AA%A8%EB%8D%B8%EC%9D%B4-%EB%B0%94%EB%80%94-%EB%95%8C%EB%A7%88%EB%8B%A4-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%EC%9D%84-%EB%8B%A4%EC%8B%9C-%EC%A7%9C%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A0%A4%EA%B3%A0-%EB%A7%8C%EB%93%A0-API-pf22vl40) | [@mikaozhao](https://velog.io/@mikaozhao) |
-| 2026.12.20 | [이젠 아카데미 강남 카티아 9주차 정리](https://velog.io/@captain1/%EC%9D%B4%EC%A0%A0-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-%EA%B0%95%EB%82%A8-%EC%B9%B4%ED%8B%B0%EC%95%84-9%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC) | [@captain1](https://velog.io/@captain1) |
+| 2026.12.21 | [축구·농구 경기 승률을 포아송 xG와 가우시안 모델로 계산하는 1인 개발 플랫폼 구축기 (Next.js + FastAPI + Cloud Run)](https://velog.io/@scorenix/scorenix-sports-ai-poisson-xg-architecture) | [@scorenix](https://velog.io/@scorenix) |
+| 2026.12.21 | [말이 트이는 컴퓨터 사이언스 - 2. 운영체제 > 6~7) 메모리 관리 & 가상 메모리, 파일 시스템 & 디스크 관리](https://velog.io/@cramfull/%EB%A7%90%EC%9D%B4-%ED%8A%B8%EC%9D%B4%EB%8A%94-%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-2.-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C-67-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC-%EA%B0%80%EC%83%81-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%8C%8C%EC%9D%BC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%94%94%EC%8A%A4%ED%81%AC-%EA%B4%80%EB%A6%AC) | [@cramfull](https://velog.io/@cramfull) |
+| 2026.12.21 | [전담 직원이 없는 소기업을 위해 공공데이터 OpenAPI 10종으로 4대 공공입찰 분석기를 만든 과정](https://velog.io/@scorenix/bidnix-public-bidding-g2b-s2b-guide) | [@scorenix](https://velog.io/@scorenix) |
+| 2026.12.21 | [Mistral 5 Flash와 AA 지수 v5.1의 점수 및 비용 변화](https://velog.io/@folkbench_dev/mistral-5-flash-intelligence-index-v5-1-what-changed) | [@folkbench_dev](https://velog.io/@folkbench_dev) |
+| 2026.12.21 | [중고거래 미배송·환불 지연 시 카톡 대화와 계좌이체 내역을 한 묶음 PDF로 정리하는 체크리스트](https://velog.io/@evidencevault/%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%EB%AF%B8%EB%B0%B0%EC%86%A1%ED%99%98%EB%B6%88%EC%A7%80%EC%97%B0%EC%8B%9C%EC%B9%B4%ED%86%A1%EB%8C%80%ED%99%94%EC%99%80-%EA%B3%84%EC%A2%8C%EC%9D%B4%EC%B2%B4-%EB%82%B4%EC%97%AD%EC%9D%84-%ED%95%9C-%EB%AC%B6%EC%9D%8C-PDF%EB%A1%9C-%EC%A0%95%EB%A6%AC%ED%95%98%EB%8A%94-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8) | [@evidencevault](https://velog.io/@evidencevault) |
+| 2026.12.21 | [층간소음 분쟁 시 주간·야간 데시벨(dB) 소음일지와 문자·녹취 시간순 정리 실전 가이드](https://velog.io/@evidencevault/%EC%B8%B5%EA%B0%84%EC%86%8C%EC%9D%8C-%EB%B6%84%EC%9F%81-%EC%8B%9C-%EC%A3%BC%EA%B0%84%EC%95%BC%EA%B0%84-%EB%8D%B0%EC%8B%9C%EB%B2%A8dB-%EC%86%8C%EC%9D%8C%EC%9D%BC%EC%A7%80%EC%99%80-%EB%AC%B8%EC%9E%90%EB%85%B9%EC%B7%A8-%EC%8B%9C%EA%B0%84%EC%88%9C-%EC%A0%95%EB%A6%AC-%EC%8B%A4%EC%A0%84-%EA%B0%80%EC%9D%B4%EB%93%9C) | [@evidencevault](https://velog.io/@evidencevault) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
