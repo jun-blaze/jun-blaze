@@ -81,12 +81,12 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 <!-- VELOG:START -->
 | 날짜 | 글 | 글쓴이 |
 |---|---|---|
-| 2026.12.20 | [유튜브 제목·태그·체류시간·업로드 골든타임 SEO 실전 가이드 — SNSDAM(SNS담(sns담)) 무료 도구 활용법](https://velog.io/@sinjomarketing/snsdam-youtube-seo-posting-time) | [@sinjomarketing](https://velog.io/@sinjomarketing) |
-| 2026.12.20 | [Gumroad 수수료 10%+$0.50이 전부가 아니다 — 한국 셀러 실수령·정산 계산 정리](https://velog.io/@jinrov72/Gumroad-%EC%88%98%EC%88%98%EB%A3%8C-100.50%EC%9D%B4-%EC%A0%84%EB%B6%80%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4-%ED%95%9C%EA%B5%AD-%EC%85%80%EB%9F%AC-%EC%8B%A4%EC%88%98%EB%A0%B9%EC%A0%95%EC%82%B0-%EA%B3%84%EC%82%B0-%EC%A0%95%EB%A6%AC) | [@jinrov72](https://velog.io/@jinrov72) |
-| 2026.12.20 | [[Vercel] 공공 API 호출 주체와 연동 구조, 서버 크론에서만 호출하기](https://velog.io/@pjhyng0125/Vercel-%EA%B3%B5%EA%B3%B5-API-%ED%98%B8%EC%B6%9C-%EC%A3%BC%EC%B2%B4%EC%99%80-%EC%97%B0%EB%8F%99-%EA%B5%AC%EC%A1%B0-%EC%84%9C%EB%B2%84-%ED%81%AC%EB%A1%A0%EC%97%90%EC%84%9C%EB%A7%8C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0) | [@pjhyng0125](https://velog.io/@pjhyng0125) |
-| 2026.12.20 | [[Making THE CROWN #11] 사건을 읽는 것과 정책을 확정하는 것은 다르다](https://velog.io/@ms_moon/Making-THE-CROWN-11-%EC%82%AC%EA%B1%B4%EC%9D%84-%EC%9D%BD%EB%8A%94-%EA%B2%83%EA%B3%BC-%EC%A0%95%EC%B1%85%EC%9D%84-%ED%99%95%EC%A0%95%ED%95%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EB%8B%A4%EB%A5%B4%EB%8B%A4) | [@ms_moon](https://velog.io/@ms_moon) |
-| 2026.12.20 | [테스터가 막히는 화면 6가지](https://velog.io/@act605/%ED%85%8C%EC%8A%A4%ED%84%B0%EA%B0%80-%EB%A7%89%ED%9E%88%EB%8A%94-%ED%99%94%EB%A9%B4-6%EA%B0%80%EC%A7%80) | [@act605](https://velog.io/@act605) |
-| 2026.12.20 | [URL 단축 (Shorten URL) 구현 방법](https://velog.io/@quill_kim/URL-%EB%8B%A8%EC%B6%95-Shorten-URL-%EA%B5%AC%ED%98%84-%EB%B0%A9%EB%B2%95) | [@quill_kim](https://velog.io/@quill_kim) |
+| 2026.12.20 | [DNS가 도메인의 IP를 찾는 방법](https://velog.io/@nyeongwoong/DNS%EA%B0%80-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%98-IP%EB%A5%BC-%EC%B0%BE%EB%8A%94-%EB%B0%A9%EB%B2%95) | [@nyeongwoong](https://velog.io/@nyeongwoong) |
+| 2026.12.20 | [수수료는 누가 내야 하는가](https://velog.io/@sooondae17/%EC%88%98%EC%88%98%EB%A3%8C%EB%8A%94-%EB%88%84%EA%B0%80-%EB%82%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B0%80) | [@sooondae17](https://velog.io/@sooondae17) |
+| 2026.12.20 | [JS 3일차](https://velog.io/@ksm524923/JS-3%EC%9D%BC%EC%B0%A8) | [@ksm524923](https://velog.io/@ksm524923) |
+| 2026.12.20 | [침해사고 대응과 디지털 포렌식 (2)](https://velog.io/@joon_ai/%EC%B9%A8%ED%95%B4%EC%82%AC%EA%B3%A0-%EB%8C%80%EC%9D%91%EA%B3%BC-%EB%94%94%EC%A7%80%ED%84%B8-%ED%8F%AC%EB%A0%8C%EC%8B%9D-2) | [@joon_ai](https://velog.io/@joon_ai) |
+| 2026.12.20 | [AI 영상 모델이 바뀔 때마다 파이프라인을 다시 짜지 않으려고 만든 API](https://velog.io/@mikaozhao/AI-%EC%98%81%EC%83%81-%EB%AA%A8%EB%8D%B8%EC%9D%B4-%EB%B0%94%EB%80%94-%EB%95%8C%EB%A7%88%EB%8B%A4-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%EC%9D%84-%EB%8B%A4%EC%8B%9C-%EC%A7%9C%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A0%A4%EA%B3%A0-%EB%A7%8C%EB%93%A0-API-pf22vl40) | [@mikaozhao](https://velog.io/@mikaozhao) |
+| 2026.12.20 | [이젠 아카데미 강남 카티아 9주차 정리](https://velog.io/@captain1/%EC%9D%B4%EC%A0%A0-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-%EA%B0%95%EB%82%A8-%EC%B9%B4%ED%8B%B0%EC%95%84-9%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC) | [@captain1](https://velog.io/@captain1) |
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
