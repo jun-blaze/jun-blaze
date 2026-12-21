@@ -79,14 +79,7 @@ DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스�
 ## velog 최신 개발 글
 
 <!-- VELOG:START -->
-| 날짜 | 글 | 글쓴이 |
-|---|---|---|
-| 2026.12.21 | [[Cylab] Riddle Registry (picoCTF)](https://velog.io/@jellyzergling/Cylab-Riddle-Registry) | [@jellyzergling](https://velog.io/@jellyzergling) |
-| 2026.12.21 | [[무료 Lite 체험] 100% 오프라인 OBS·OneComme 3in1 방송 오버레이 — 리액션 탱크·출석 스탬프·댓글 엔드롤 (16:9 & 세로 9:16 쇼츠 대응)](https://velog.io/@evidencevault/%EB%AC%B4%EB%A3%8C-Lite-%EC%B2%B4%ED%97%98-100-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-OBSOneComme-3in1-%EB%B0%A9%EC%86%A1-%EC%98%A4%EB%B2%84%EB%A0%88%EC%9D%B4-%EB%A6%AC%EC%95%A1%EC%85%98-%ED%83%B1%ED%81%AC%EC%B6%9C%EC%84%9D-%EC%8A%A4%ED%83%AC%ED%94%84%EB%8C%93%EA%B8%80-%EC%97%94%EB%93%9C%EB%A1%A4-169-%EC%84%B8%EB%A1%9C-916-%EC%87%BC%EC%B8%A0-%EB%8C%80%EC%9D%91) | [@evidencevault](https://velog.io/@evidencevault) |
-| 2026.12.21 | [GPT-6.2 Sol 비용 비교 OpenCode, Codex, Pi](https://velog.io/@folkbench_dev/gpt-6-2-sol-codex-opencode-pi-cost) | [@folkbench_dev](https://velog.io/@folkbench_dev) |
-| 2026.12.21 | [[Java] 코딩테스트 -  코드 처리하기](https://velog.io/@hyo_min/Java-%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0) | [@hyo_min](https://velog.io/@hyo_min) |
-| 2026.12.21 | [RAG 실습기 3편 2/2: 캐시 권한, 변경 기록, 데이터 보관 기간](https://velog.io/@reve777/RAG-%EC%8B%A4%EC%8A%B5%EA%B8%B0-3%ED%8E%B8-2-%EC%BA%90%EC%8B%9C-%EA%B6%8C%ED%95%9C-%EB%B3%80%EA%B2%BD-%EA%B8%B0%EB%A1%9D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B4%EA%B4%80-%EA%B8%B0%EA%B0%84) | [@reve777](https://velog.io/@reve777) |
-| 2026.12.21 | [RAG 실습기 3편 1/2: GPU 없는 사내 RAG 서비스, 2.6.3→2.7.3 운영 다듬기](https://velog.io/@reve777/RAG-%EC%8B%A4%EC%8A%B5%EA%B8%B0-3%ED%8E%B8-1-GPU-%EC%97%86%EB%8A%94-%EC%82%AC%EB%82%B4-RAG-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9A%B4%EC%98%81-%EB%8B%A4%EB%93%AC%EA%B8%B0) | [@reve777](https://velog.io/@reve777) |
+아직 표시할 글이 없습니다.
 <!-- VELOG:END -->
 
 <sub>6시간마다 [GitHub Actions](.github/workflows/velog-feed.yml)로 자동 갱신됩니다.
