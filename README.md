@@ -3,6 +3,14 @@
 백엔드와 인프라를 함께 다룹니다. 직접 만든 서비스를 [qwer4.org](https://qwer4.org)에 올려
 운영하고, 배포와 모니터링까지 붙여 끝까지 굴러가게 만드는 쪽에 관심이 있습니다.
 
+막혔던 문제와 알게 된 것은 손그림과 함께 **[blog.qwer4.org](https://blog.qwer4.org)** 에 적어 둡니다.
+
+- [FTP 파일 목록 300개에 접속이 301번 나간 이유](https://blog.qwer4.org/2.Permanent_Notes/FTP-%ED%8C%8C%EC%9D%BC-%EB%AA%A9%EB%A1%9D-300%EA%B0%9C%EC%97%90-%EC%A0%91%EC%86%8D%EC%9D%B4-301%EB%B2%88-%EB%82%98%EA%B0%84-%EC%9D%B4%EC%9C%A0)
+- [낙관적 락에서 version은 자바 객체의 번호가 아니다](https://blog.qwer4.org/2.Permanent_Notes/%EB%82%99%EA%B4%80%EC%A0%81-%EB%9D%BD%EC%97%90%EC%84%9C-version%EC%9D%80-%EC%9E%90%EB%B0%94-%EA%B0%9D%EC%B2%B4%EC%9D%98-%EB%B2%88%ED%98%B8%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4)
+- [커넥션 풀 크기: 늘렸더니 왜 더 느려질까](https://blog.qwer4.org/6.Archive/%EB%B6%80%ED%8A%B8%EC%BA%A0%ED%94%84-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%95%AD%ED%95%B499/%EB%A9%98%ED%86%A0%EB%A7%81-%EB%A6%AC%EB%B7%B0/%EC%BB%A4%EB%84%A5%EC%85%98-%ED%92%80-%ED%81%AC%EA%B8%B0-%EC%A0%95%ED%95%98%EA%B8%B0)
+
+그림만 훑어보려면 [그림으로 보기](https://blog.qwer4.org/drawings)가 빠릅니다.
+
 ---
 
 ## 기술 스택
@@ -49,11 +57,8 @@
 | 서비스 | 주소 | 스택 |
 |---|---|---|
 | **포털** | [qwer4.org](https://qwer4.org) | Vue 3, TypeScript, Tailwind, Vite |
-| **블로그** | [blog.qwer4.org](https://blog.qwer4.org) | Quartz |
-| **앨범** | [album.qwer4.org](https://album.qwer4.org) | Kotlin, Ktor, SQLite |
+| **블로그** | [blog.qwer4.org](https://blog.qwer4.org) | Kotlin, Spring Boot, PostgreSQL |
 | **쇼핑·결제** | [shop.qwer4.org](https://shop.qwer4.org) | Java 21, Spring Boot 3.3, Spring Security, JPA, PostgreSQL |
-| **공공주택 알리미** | [housing.qwer4.org](https://housing.qwer4.org) | Kotlin, Spring Boot, WebFlux, 코루틴 |
-| **MKDP** | [mkdp.qwer4.org](https://mkdp.qwer4.org) | Kotlin, Spring Boot, Vue 3, PostgreSQL |
 
 서비스마다 같은 순서를 따릅니다 — 컨테이너 생성 → nginx → Cloudflare Tunnel → 헬스체크
 → 관리 대시보드 등록 → 모니터링 편입. 외부에는 Cloudflare Tunnel로만 열고, 관리자 경로는
@@ -63,13 +68,13 @@ Cloudflare Access와 OAuth 뒤에 둡니다.
 
 ## 공개 저장소
 
-### [side-market-data-platform](https://github.com/wnstjqaodls/side-market-data-platform) — MKDP
+### [side-market-data-platform](https://github.com/jun-blaze/side-market-data-platform) — MKDP
 
 DART 공시·재무를 조회하고, 주식과 ETF로 포트폴리오 백테스트를 돌리는 서비스입니다.
 
 2022년에 공동 개발자와 시작후 일시중단된 프로젝트를 다시 만든 것입니다. 당시 핵심 기능이었던
 백테스트는 DART가 일별 주가를 제공하지 않아 구현 자체가 불가능한 설계였고, 중단한 이유였습니다. 남은 코드에서 의도를 역추적한 기록은
-[V1 회고](https://github.com/wnstjqaodls/side-market-data-platform/blob/main/docs/V1-RETROSPECTIVE.md)에
+[V1 회고](https://github.com/jun-blaze/side-market-data-platform/blob/main/docs/V1-RETROSPECTIVE.md)에
 정리했습니다.
 
 `Kotlin 2.0` · `Spring Boot 3.3` · `Vue 3` · `PostgreSQL 16` · `Flyway` · 단일 jar + systemd + nginx
